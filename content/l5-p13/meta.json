@@ -1,0 +1,34 @@
+{
+  "level": 5, "number": 13,
+  "title": "The Practice Client",
+  "tagline": "Run one complete job from first hello to final delivery, with a real person and no money on the line.",
+  "time": "About 5 hours, spread over a week or two",
+  "pdf": "guides/L5-P13_Practice-Client_Guide.pdf",
+  "keep": 5,
+  "editTask": "I have edited, exported in two sizes and delivered the photos",
+  "skills": [
+    { "id": "brief", "name": "Turning a brief into a shot list", "redo": "the seven questions with a new person" },
+    { "id": "run", "name": "Running a shoot", "redo": "the pre-flight check" },
+    { "id": "batch", "name": "Fast, consistent editing", "redo": "the culling funnel" },
+    { "id": "deliver", "name": "Delivering and following up", "redo": "the delivery message" }
+  ],
+  "niches": ["Brand", "Automotive", "Real estate", "Food and restaurant", "Product"],
+  "habit": "Ask for the testimonial within a day of delivery, and only use real words from real clients.",
+  "terms": [
+    { "t": "Brief", "d": "A short summary of what the client needs and why. A recipe card before cooking." },
+    { "t": "Scope", "d": "What's included, and what isn't. Like a menu, where extra fries cost extra." },
+    { "t": "Turnaround", "d": "The time from shoot to delivery." },
+    { "t": "Client gallery", "d": "A private web page where clients view and download their photos." },
+    { "t": "Testimonial", "d": "A few sentences from a real client about working with you, shared with their approval." }
+  ],
+  "quiz": [
+    { "id": "list", "q": "You have written the shot list from the client's answers. What do you do before the shoot?", "right": "Read it back and ask if they'd be happy with that", "wrong": ["Keep it private so the photos are a surprise", "Double the number of photos to be safe"], "why": "When they say yes to the list, you both know exactly what success looks like." },
+    { "id": "days", "q": "You think editing will take four days. What delivery time do you promise?", "right": "Seven days", "wrong": ["Four days", "Two days, to impress them"], "why": "Promise a little more time than you need. Deliver on day five and you look like a hero instead of being late." },
+    { "id": "more", "q": "Halfway through, the client asks for ten extra products that weren't agreed. What do you say?", "right": "\"Happy to! That's outside what we agreed, so let me send you an option\"", "wrong": ["\"No, that isn't in the scope\"", "\"Sure, I'll add them for nothing\""], "why": "It stays friendly and still protects your time. Scope is the menu, and extras are extra." },
+    { "id": "email", "q": "It is a free job for a friend. Do you still need something in writing?", "right": "Yes, a short email they reply to with \"agreed\"", "wrong": ["No, written agreements are only for paid work", "No, a phone call is enough"], "why": "What, when, how many and how the photos may be used. It prevents nearly every misunderstanding, above all between friends." },
+    { "id": "night", "q": "You get home tired after the shoot. What can't wait until morning?", "right": "Copying the files to two places", "wrong": ["Editing the best photo", "Sending the client a preview"], "why": "Until there are copies, one broken card could lose the whole job." },
+    { "id": "sizes", "q": "Which files do you hand over?", "right": "Large JPEGs for print and smaller ones for the web", "wrong": ["The RAW files only", "Screenshots of the edited photos"], "why": "Two clearly named sizes mean the client can use them right away. The web size is about 2048 pixels on the long side." },
+    { "id": "mistake", "q": "You realize you will miss the delivery date by a day. What is the best move?", "right": "Tell the client now, with a new date you can keep", "wrong": ["Wait to see if they notice", "Send half the photos without a word"], "why": "Say it early, say what you'll do and then do it. Trust often ends up stronger." },
+    { "id": "free", "q": "How should you treat working for free?", "right": "Set a limit and give each job a purpose", "wrong": ["Accept every free job for the exposure", "Never do it, not even once"], "why": "About three practice jobs is plenty. Each should fill a portfolio gap, earn a testimonial or make a connection." }
+  ]
+}

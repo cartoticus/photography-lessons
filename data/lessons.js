@@ -1883,5 +1883,449 @@ const LESSONS = [
     "why": "Show the work you want to be hired for. A clear theme is easier to remember and recommend."
    }
   ]
+ },
+ {
+  "id": "l5-p13",
+  "shots": 12,
+  "level": 5,
+  "number": 13,
+  "title": "The Practice Client",
+  "tagline": "Run one complete job from first hello to final delivery, with a real person and no money on the line.",
+  "time": "About 5 hours, spread over a week or two",
+  "pdf": "guides/L5-P13_Practice-Client_Guide.pdf",
+  "keep": 5,
+  "editTask": "I have edited, exported in two sizes and delivered the photos",
+  "skills": [
+   {
+    "id": "brief",
+    "name": "Turning a brief into a shot list",
+    "redo": "the seven questions with a new person"
+   },
+   {
+    "id": "run",
+    "name": "Running a shoot",
+    "redo": "the pre-flight check"
+   },
+   {
+    "id": "batch",
+    "name": "Fast, consistent editing",
+    "redo": "the culling funnel"
+   },
+   {
+    "id": "deliver",
+    "name": "Delivering and following up",
+    "redo": "the delivery message"
+   }
+  ],
+  "niches": [
+   "Brand",
+   "Automotive",
+   "Real estate",
+   "Food and restaurant",
+   "Product"
+  ],
+  "habit": "Ask for the testimonial within a day of delivery, and only use real words from real clients.",
+  "terms": [
+   {
+    "t": "Brief",
+    "d": "A short summary of what the client needs and why. A recipe card before cooking."
+   },
+   {
+    "t": "Scope",
+    "d": "What's included, and what isn't. Like a menu, where extra fries cost extra."
+   },
+   {
+    "t": "Turnaround",
+    "d": "The time from shoot to delivery."
+   },
+   {
+    "t": "Client gallery",
+    "d": "A private web page where clients view and download their photos."
+   },
+   {
+    "t": "Testimonial",
+    "d": "A few sentences from a real client about working with you, shared with their approval."
+   }
+  ],
+  "quiz": [
+   {
+    "id": "list",
+    "q": "You have written the shot list from the client's answers. What do you do before the shoot?",
+    "right": "Read it back and ask if they'd be happy with that",
+    "wrong": [
+     "Keep it private so the photos are a surprise",
+     "Double the number of photos to be safe"
+    ],
+    "why": "When they say yes to the list, you both know exactly what success looks like."
+   },
+   {
+    "id": "days",
+    "q": "You think editing will take four days. What delivery time do you promise?",
+    "right": "Seven days",
+    "wrong": [
+     "Four days",
+     "Two days, to impress them"
+    ],
+    "why": "Promise a little more time than you need. Deliver on day five and you look like a hero instead of being late."
+   },
+   {
+    "id": "more",
+    "q": "Halfway through, the client asks for ten extra products that weren't agreed. What do you say?",
+    "right": "\"Happy to! That's outside what we agreed, so let me send you an option\"",
+    "wrong": [
+     "\"No, that isn't in the scope\"",
+     "\"Sure, I'll add them for nothing\""
+    ],
+    "why": "It stays friendly and still protects your time. Scope is the menu, and extras are extra."
+   },
+   {
+    "id": "email",
+    "q": "It is a free job for a friend. Do you still need something in writing?",
+    "right": "Yes, a short email they reply to with \"agreed\"",
+    "wrong": [
+     "No, written agreements are only for paid work",
+     "No, a phone call is enough"
+    ],
+    "why": "What, when, how many and how the photos may be used. It prevents nearly every misunderstanding, above all between friends."
+   },
+   {
+    "id": "night",
+    "q": "You get home tired after the shoot. What can't wait until morning?",
+    "right": "Copying the files to two places",
+    "wrong": [
+     "Editing the best photo",
+     "Sending the client a preview"
+    ],
+    "why": "Until there are copies, one broken card could lose the whole job."
+   },
+   {
+    "id": "sizes",
+    "q": "Which files do you hand over?",
+    "right": "Large JPEGs for print and smaller ones for the web",
+    "wrong": [
+     "The RAW files only",
+     "Screenshots of the edited photos"
+    ],
+    "why": "Two clearly named sizes mean the client can use them right away. The web size is about 2048 pixels on the long side."
+   },
+   {
+    "id": "mistake",
+    "q": "You realize you will miss the delivery date by a day. What is the best move?",
+    "right": "Tell the client now, with a new date you can keep",
+    "wrong": [
+     "Wait to see if they notice",
+     "Send half the photos without a word"
+    ],
+    "why": "Say it early, say what you'll do and then do it. Trust often ends up stronger."
+   },
+   {
+    "id": "free",
+    "q": "How should you treat working for free?",
+    "right": "Set a limit and give each job a purpose",
+    "wrong": [
+     "Accept every free job for the exposure",
+     "Never do it, not even once"
+    ],
+    "why": "About three practice jobs is plenty. Each should fill a portfolio gap, earn a testimonial or make a connection."
+   }
+  ]
+ },
+ {
+  "id": "l5-p14",
+  "shots": 12,
+  "level": 5,
+  "number": 14,
+  "title": "Name Your Price",
+  "tagline": "Turn your skills into three simple packages, with prices you can say out loud without blushing.",
+  "time": "About 4 hours",
+  "pdf": "guides/L5-P14_Name-Your-Price_Guide.pdf",
+  "keep": 3,
+  "editTask": "I have edited my samples and built a one-page price guide",
+  "skills": [
+   {
+    "id": "number",
+    "name": "Knowing your minimum",
+    "redo": "the price builder"
+   },
+   {
+    "id": "packages",
+    "name": "Building clear packages",
+    "redo": "the ten-second test on your price guide"
+   },
+   {
+    "id": "rights",
+    "name": "Explaining usage rights",
+    "redo": "the license dial"
+   },
+   {
+    "id": "say",
+    "name": "Saying your price calmly",
+    "redo": "the mirror test"
+   }
+  ],
+  "niches": [
+   "Automotive",
+   "Portraits",
+   "Events",
+   "Real estate",
+   "Product"
+  ],
+  "habit": "Give photography money its own bank account, and move your tax portion the day you are paid.",
+  "terms": [
+   {
+    "t": "Overhead",
+    "d": "Costs you pay even with no jobs, such as software, insurance and a website."
+   },
+   {
+    "t": "License",
+    "d": "Permission to use a photo in agreed ways while you still own it. Like renting out a house rather than selling it."
+   },
+   {
+    "t": "Deposit",
+    "d": "Part of the price, paid up front to hold the date."
+   },
+   {
+    "t": "Anchor",
+    "d": "A higher option that makes the middle one feel reasonable. The biggest popcorn at the movies."
+   },
+   {
+    "t": "Net profit",
+    "d": "What's left after business costs."
+   }
+  ],
+  "quiz": [
+   {
+    "id": "hours",
+    "q": "A client books a one-hour shoot. How many hours do you count when you work out your price?",
+    "right": "Every hour the job takes, including editing, travel and messages",
+    "wrong": [
+     "One hour",
+     "One hour, plus an hour for setting up"
+    ],
+    "why": "Shooting is the tip of the iceberg. Your log from earlier projects shows how long jobs really take."
+   },
+   {
+    "id": "math",
+    "q": "A job takes 5 hours at your goal of $20 an hour, with $10 parking and $10 overhead. What is it before any cushion?",
+    "right": "$120",
+    "wrong": [
+     "$100",
+     "$40"
+    ],
+    "why": "5 × $20 is $100 for your time, plus $10 and $10. These are made-up numbers to show the method, not a rate to charge."
+   },
+   {
+    "id": "expensive",
+    "q": "Someone says your price is too high for them. What do you offer?",
+    "right": "A smaller package with less in it",
+    "wrong": [
+     "The same package for less",
+     "Lower-quality editing"
+    ],
+    "why": "Reduce the work, not your worth. Every client should still get your best quality."
+   },
+   {
+    "id": "differ",
+    "q": "What should make your three packages different from each other?",
+    "right": "How much they get and how they may use it",
+    "wrong": [
+     "How carefully you edit",
+     "How quickly you answer their messages"
+    ],
+    "why": "Quality and good service go to everyone. Amount and use are easy to compare and fair to charge for."
+   },
+   {
+    "id": "ad",
+    "q": "A family wants a print for their hallway. A brand wants the same photo for a national ad. Why does the brand pay more?",
+    "right": "Its license allows far wider use",
+    "wrong": [
+     "The file is larger",
+     "Brands have bigger budgets, so you guess"
+    ],
+    "why": "The price follows the use: where, how long and how widely the photo appears."
+   },
+   {
+    "id": "own",
+    "q": "In the US, who usually owns the copyright in photos you shoot for a client?",
+    "right": "You, unless you are an employee or signed it away",
+    "wrong": [
+     "The client, as soon as they pay",
+     "Whoever owns the thing in the photo"
+    ],
+    "why": "Clients normally receive a license. Employment and work-made-for-hire agreements are exceptions, so read before you sign."
+   },
+   {
+    "id": "silence",
+    "q": "You say your price and the client goes quiet. What do you do?",
+    "right": "Wait",
+    "wrong": [
+     "Offer a discount",
+     "Explain why it costs so much"
+    ],
+    "why": "People need a moment to think. Practice saying the number and then stopping."
+   },
+   {
+    "id": "deposit",
+    "q": "Why ask for a deposit?",
+    "right": "It holds the date and shows the booking is serious",
+    "wrong": [
+     "It replaces the written agreement",
+     "It means no invoice is needed"
+    ],
+    "why": "You turn away other work for that date. You still need the agreement and the invoice."
+   }
+  ]
+ },
+ {
+  "id": "l5-p15",
+  "shots": 12,
+  "level": 5,
+  "number": 15,
+  "title": "Open for Business",
+  "tagline": "Build your storefront, tell the world, and invite your first paying client. You're ready.",
+  "time": "About 5 hours, plus a four-week launch plan",
+  "pdf": "guides/L5-P15_Open-for-Business_Guide.pdf",
+  "keep": 5,
+  "editTask": "I have cropped and exported my launch photos for each place they will appear",
+  "skills": [
+   {
+    "id": "brand",
+    "name": "Showing who you are",
+    "redo": "Shots 1 to 3"
+   },
+   {
+    "id": "page",
+    "name": "Building a clear storefront",
+    "redo": "the five-second test on your page"
+   },
+   {
+    "id": "market",
+    "name": "Starting real conversations",
+    "redo": "five personal messages"
+   },
+   {
+    "id": "basics",
+    "name": "Business basics",
+    "redo": "the launch checklist"
+   }
+  ],
+  "niches": [
+   "Brand",
+   "Automotive",
+   "Portraits"
+  ],
+  "habit": "Spend a Friday half hour: thank one person, follow up with two, share one photo, write one lesson.",
+  "terms": [
+   {
+    "t": "Brand",
+    "d": "What people remember and feel about you, like the way your favorite café makes you feel."
+   },
+   {
+    "t": "Call to action",
+    "d": "The one thing you want people to do next. A door with a clear \"Come in\" sign."
+   },
+   {
+    "t": "Referral",
+    "d": "A client who comes to you through another client."
+   },
+   {
+    "t": "Sole proprietor",
+    "d": "The simplest way to run a one-person business, with no separate legal company."
+   },
+   {
+    "t": "LLC",
+    "d": "A legal structure that can help separate business debts from your personal belongings."
+   },
+   {
+    "t": "DBA",
+    "d": "\"Doing business as\": registering a business name that isn't your own legal name."
+   },
+   {
+    "t": "Alt text",
+    "d": "A short description of a picture, read aloud by screen readers and used by search engines."
+   }
+  ],
+  "quiz": [
+   {
+    "id": "looks",
+    "q": "Plenty of people visit your page, but nobody gets in touch. What do you work on first?",
+    "right": "Trust and a clearer contact button",
+    "wrong": [
+     "Posting twice as often",
+     "Lowering every price"
+    ],
+    "why": "They already see you, so more visitors won't fix it. Find the weak link between looking and asking."
+   },
+   {
+    "id": "button",
+    "q": "How many main actions should your one-page site ask for?",
+    "right": "One",
+    "wrong": [
+     "Three, so there is something for everyone",
+     "None, so it doesn't feel pushy"
+    ],
+    "why": "A single clear next step is easy to follow. Every extra choice makes doing nothing more likely."
+   },
+   {
+    "id": "first",
+    "q": "Where will your first ten clients most likely come from?",
+    "right": "People you know, and the people they know",
+    "wrong": [
+     "Paid ads",
+     "Strangers searching the web"
+    ],
+    "why": "Start close, do excellent work and ask for introductions. Personal messages beat clever adverts."
+   },
+   {
+    "id": "spend",
+    "q": "You have a small launch budget. What comes before a new lens?",
+    "right": "Registration, licenses and insurance",
+    "wrong": [
+     "A professional logo",
+     "A second camera body"
+    ],
+    "why": "Spend first on what keeps you legal and safe. Let paid jobs buy the gear."
+   },
+   {
+    "id": "ready",
+    "q": "Your website isn't perfect, but your insurance and local license are sorted. Launch?",
+    "right": "Yes, and improve it as you go",
+    "wrong": [
+     "No, wait until every page is finished",
+     "No, wait until you have 50 photos"
+    ],
+    "why": "Start before it feels perfect. The legal and insurance items are the ones to finish first."
+   },
+   {
+    "id": "review",
+    "q": "You have no reviews yet. What do you put on your page?",
+    "right": "Nothing invented: say you are newly open",
+    "wrong": [
+     "A few made-up ones until real ones arrive",
+     "Reviews borrowed from another photographer"
+    ],
+    "why": "Fake reviews break trust, and they can break the law. Honesty attracts clients you'll enjoy working with."
+   },
+   {
+    "id": "message",
+    "q": "Which message to a local detailer is most likely to get a reply?",
+    "right": "One that mentions their work and asks one easy question",
+    "wrong": [
+     "A price list sent to 50 shops at once",
+     "A long story about your camera gear"
+    ],
+    "why": "Personal, short and useful works. Give them something simple to say yes to."
+   },
+   {
+    "id": "no",
+    "q": "A business says no to your offer. What does the guide suggest?",
+    "right": "Thank them and check in politely in a few months",
+    "wrong": [
+     "Follow up every day until they agree",
+     "Cross them off for good"
+    ],
+    "why": "A no usually means not now. Being pleasant about it keeps the door open."
+   }
+  ]
  }
 ];

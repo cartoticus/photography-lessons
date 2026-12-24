@@ -1,0 +1,36 @@
+{
+  "level": 5, "number": 15,
+  "title": "Open for Business",
+  "tagline": "Build your storefront, tell the world, and invite your first paying client. You're ready.",
+  "time": "About 5 hours, plus a four-week launch plan",
+  "pdf": "guides/L5-P15_Open-for-Business_Guide.pdf",
+  "keep": 5,
+  "editTask": "I have cropped and exported my launch photos for each place they will appear",
+  "skills": [
+    { "id": "brand", "name": "Showing who you are", "redo": "Shots 1 to 3" },
+    { "id": "page", "name": "Building a clear storefront", "redo": "the five-second test on your page" },
+    { "id": "market", "name": "Starting real conversations", "redo": "five personal messages" },
+    { "id": "basics", "name": "Business basics", "redo": "the launch checklist" }
+  ],
+  "niches": ["Brand", "Automotive", "Portraits"],
+  "habit": "Spend a Friday half hour: thank one person, follow up with two, share one photo, write one lesson.",
+  "terms": [
+    { "t": "Brand", "d": "What people remember and feel about you, like the way your favorite café makes you feel." },
+    { "t": "Call to action", "d": "The one thing you want people to do next. A door with a clear \"Come in\" sign." },
+    { "t": "Referral", "d": "A client who comes to you through another client." },
+    { "t": "Sole proprietor", "d": "The simplest way to run a one-person business, with no separate legal company." },
+    { "t": "LLC", "d": "A legal structure that can help separate business debts from your personal belongings." },
+    { "t": "DBA", "d": "\"Doing business as\": registering a business name that isn't your own legal name." },
+    { "t": "Alt text", "d": "A short description of a picture, read aloud by screen readers and used by search engines." }
+  ],
+  "quiz": [
+    { "id": "looks", "q": "Plenty of people visit your page, but nobody gets in touch. What do you work on first?", "right": "Trust and a clearer contact button", "wrong": ["Posting twice as often", "Lowering every price"], "why": "They already see you, so more visitors won't fix it. Find the weak link between looking and asking." },
+    { "id": "button", "q": "How many main actions should your one-page site ask for?", "right": "One", "wrong": ["Three, so there is something for everyone", "None, so it doesn't feel pushy"], "why": "A single clear next step is easy to follow. Every extra choice makes doing nothing more likely." },
+    { "id": "first", "q": "Where will your first ten clients most likely come from?", "right": "People you know, and the people they know", "wrong": ["Paid ads", "Strangers searching the web"], "why": "Start close, do excellent work and ask for introductions. Personal messages beat clever adverts." },
+    { "id": "spend", "q": "You have a small launch budget. What comes before a new lens?", "right": "Registration, licenses and insurance", "wrong": ["A professional logo", "A second camera body"], "why": "Spend first on what keeps you legal and safe. Let paid jobs buy the gear." },
+    { "id": "ready", "q": "Your website isn't perfect, but your insurance and local license are sorted. Launch?", "right": "Yes, and improve it as you go", "wrong": ["No, wait until every page is finished", "No, wait until you have 50 photos"], "why": "Start before it feels perfect. The legal and insurance items are the ones to finish first." },
+    { "id": "review", "q": "You have no reviews yet. What do you put on your page?", "right": "Nothing invented: say you are newly open", "wrong": ["A few made-up ones until real ones arrive", "Reviews borrowed from another photographer"], "why": "Fake reviews break trust, and they can break the law. Honesty attracts clients you'll enjoy working with." },
+    { "id": "message", "q": "Which message to a local detailer is most likely to get a reply?", "right": "One that mentions their work and asks one easy question", "wrong": ["A price list sent to 50 shops at once", "A long story about your camera gear"], "why": "Personal, short and useful works. Give them something simple to say yes to." },
+    { "id": "no", "q": "A business says no to your offer. What does the guide suggest?", "right": "Thank them and check in politely in a few months", "wrong": ["Follow up every day until they agree", "Cross them off for good"], "why": "A no usually means not now. Being pleasant about it keeps the door open." }
+  ]
+}

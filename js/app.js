@@ -144,6 +144,7 @@ function enhance(l, tab) {
     track(`shoot:${i}`, box, shot);
   });
   $$('table', body).filter(isScorecard).forEach(t => scorecard(l, t));
+  $$('table', body).filter(t => /^your minimum/i.test(t.rows[t.rows.length - 1].cells[0].textContent.trim())).forEach(t => priceBuilder(l, t));
   $$('table:not(.score)', body).forEach(t => {
     const heads = [...t.rows[0].cells];
     if (heads.every(c => c.tagName === 'TH')) {
@@ -192,6 +193,35 @@ function scorecard(l, t) {
     if (sel.value) scores[key] = +sel.value; else delete scores[key];
     save(); draw();
   }; });
+  draw();
+}
+
+// The worked pricing example stays as printed. Below it goes the same sum with the learner's own numbers.
+const PRICE = [['shoot', 'Hours shooting', 2], ['edit', 'Hours editing', 3], ['travel', 'Hours traveling', 1], ['admin', 'Hours on messages and admin', 1],
+  ['rate', 'Hourly pay you want ($)', 30], ['costs', 'Costs for this job ($)', 20], ['overhead', 'Yearly overhead ($)', 1200], ['jobs', 'Jobs per year', 40], ['cushion', 'Cushion for taxes and surprises (%)', 25]];
+function minimumPrice(v) {
+  const hours = v.shoot + v.edit + v.travel + v.admin, time = hours * v.rate, share = v.jobs > 0 ? v.overhead / v.jobs : 0;
+  const base = time + v.costs + share, cushion = base * v.cushion / 100;
+  return { hours, time, share, cushion, total: base + cushion };
+}
+function priceBuilder(l, t) {
+  const s = Store.lesson(l.id), mine = (s.price ??= {}), box = document.createElement('section');
+  box.className = 'price';
+  box.innerHTML = `<h3>Work out your own minimum</h3><p>The boxes start with the made-up example. Type over them with your own numbers. They stay in this browser.</p>
+<div class="sums">${PRICE.map(([k, name, eg]) => `<div><label for="pr-${k}">${name}</label><input type="number" inputmode="decimal" min="0" step="any" id="pr-${k}" value="${esc(mine[k] ?? eg)}"></div>`).join('')}</div>
+<div class="answer" role="status"></div><button type="button" class="link">Go back to the example numbers</button>`;
+  t.after(box);
+  const usd = n => n.toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+  const draw = () => {
+    const v = Object.fromEntries(PRICE.map(([k]) => [k, Number($(`#pr-${k}`, box).value)])), out = $('.answer', box);
+    const bad = PRICE.find(([k]) => $(`#pr-${k}`, box).value === '' || !(v[k] >= 0));
+    if (bad) { out.innerHTML = `<p>Fill in "${esc(bad[1])}" with zero or more.</p>`; return; }
+    if (!v.jobs && v.overhead) { out.innerHTML = '<p>Enter at least one job per year, so the overhead can be shared out.</p>'; return; }
+    const p = minimumPrice(v);
+    out.innerHTML = `<p>Your minimum for this job <b>${usd(p.total)}</b></p><p>${usd(p.time)} for ${+p.hours.toFixed(2)} hours, ${usd(v.costs)} in costs, ${usd(p.share)} of overhead and ${usd(p.cushion)} of cushion.</p>`;
+  };
+  box.addEventListener('input', e => { const k = e.target.id.slice(3); if (e.target.value === '') delete mine[k]; else mine[k] = e.target.value; save(); draw(); });
+  $('.link', box).onclick = () => { for (const k of Object.keys(mine)) delete mine[k]; for (const [k, , eg] of PRICE) $(`#pr-${k}`, box).value = eg; save(); draw(); };
   draw();
 }
 function nearHeading(el) {

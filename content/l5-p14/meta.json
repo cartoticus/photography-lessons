@@ -1,0 +1,34 @@
+{
+  "level": 5, "number": 14,
+  "title": "Name Your Price",
+  "tagline": "Turn your skills into three simple packages, with prices you can say out loud without blushing.",
+  "time": "About 4 hours",
+  "pdf": "guides/L5-P14_Name-Your-Price_Guide.pdf",
+  "keep": 3,
+  "editTask": "I have edited my samples and built a one-page price guide",
+  "skills": [
+    { "id": "number", "name": "Knowing your minimum", "redo": "the price builder" },
+    { "id": "packages", "name": "Building clear packages", "redo": "the ten-second test on your price guide" },
+    { "id": "rights", "name": "Explaining usage rights", "redo": "the license dial" },
+    { "id": "say", "name": "Saying your price calmly", "redo": "the mirror test" }
+  ],
+  "niches": ["Automotive", "Portraits", "Events", "Real estate", "Product"],
+  "habit": "Give photography money its own bank account, and move your tax portion the day you are paid.",
+  "terms": [
+    { "t": "Overhead", "d": "Costs you pay even with no jobs, such as software, insurance and a website." },
+    { "t": "License", "d": "Permission to use a photo in agreed ways while you still own it. Like renting out a house rather than selling it." },
+    { "t": "Deposit", "d": "Part of the price, paid up front to hold the date." },
+    { "t": "Anchor", "d": "A higher option that makes the middle one feel reasonable. The biggest popcorn at the movies." },
+    { "t": "Net profit", "d": "What's left after business costs." }
+  ],
+  "quiz": [
+    { "id": "hours", "q": "A client books a one-hour shoot. How many hours do you count when you work out your price?", "right": "Every hour the job takes, including editing, travel and messages", "wrong": ["One hour", "One hour, plus an hour for setting up"], "why": "Shooting is the tip of the iceberg. Your log from earlier projects shows how long jobs really take." },
+    { "id": "math", "q": "A job takes 5 hours at your goal of $20 an hour, with $10 parking and $10 overhead. What is it before any cushion?", "right": "$120", "wrong": ["$100", "$40"], "why": "5 × $20 is $100 for your time, plus $10 and $10. These are made-up numbers to show the method, not a rate to charge." },
+    { "id": "expensive", "q": "Someone says your price is too high for them. What do you offer?", "right": "A smaller package with less in it", "wrong": ["The same package for less", "Lower-quality editing"], "why": "Reduce the work, not your worth. Every client should still get your best quality." },
+    { "id": "differ", "q": "What should make your three packages different from each other?", "right": "How much they get and how they may use it", "wrong": ["How carefully you edit", "How quickly you answer their messages"], "why": "Quality and good service go to everyone. Amount and use are easy to compare and fair to charge for." },
+    { "id": "ad", "q": "A family wants a print for their hallway. A brand wants the same photo for a national ad. Why does the brand pay more?", "right": "Its license allows far wider use", "wrong": ["The file is larger", "Brands have bigger budgets, so you guess"], "why": "The price follows the use: where, how long and how widely the photo appears." },
+    { "id": "own", "q": "In the US, who usually owns the copyright in photos you shoot for a client?", "right": "You, unless you are an employee or signed it away", "wrong": ["The client, as soon as they pay", "Whoever owns the thing in the photo"], "why": "Clients normally receive a license. Employment and work-made-for-hire agreements are exceptions, so read before you sign." },
+    { "id": "silence", "q": "You say your price and the client goes quiet. What do you do?", "right": "Wait", "wrong": ["Offer a discount", "Explain why it costs so much"], "why": "People need a moment to think. Practice saying the number and then stopping." },
+    { "id": "deposit", "q": "Why ask for a deposit?", "right": "It holds the date and shows the booking is serious", "wrong": ["It replaces the written agreement", "It means no invoice is needed"], "why": "You turn away other work for that date. You still need the agreement and the invoice." }
+  ]
+}
