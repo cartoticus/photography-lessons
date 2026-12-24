@@ -31,7 +31,7 @@ The guide needs a `.page` element per page, a `.secnum` label reading "SECTION 1
 
 `data/gear.js` holds the cameras, lenses and phones on offer, and `SHOTS`, which says what each shot needs in millimeters on the Canon T3. A new lesson needs its own line there. Phones are the flagships released from 2024 to 2026.
 
-Visitors can choose to share their gear list with the author. That stays off until `GEAR_SHEET` in `data/gear.js` holds the web address of the script in `tools/gear-sheet.gs`, deployed from the author's own Google Sheet. The address can only add, change or remove rows. It cannot read the sheet.
+Visitors can choose to share their gear list with the author. `GEAR_SHEET` in `data/gear.js` holds the web address of the script in `tools/gear-sheet.gs`, deployed from the author's own Google Sheet. Empty it to turn sharing off. The address can only add, change or remove rows. It cannot read the sheet.
 
 To preview, run `npx http-server` in this folder.
 

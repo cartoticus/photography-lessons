@@ -1,8 +1,8 @@
 // Cameras, lenses and phones offered on the gear page, and what each shot in the lessons needs.
 
 // Web address of the Google Sheet that collects shared gear lists (see tools/gear-sheet.gs).
-// While this is empty, the gear page does not offer sharing and nothing is sent anywhere.
-const GEAR_SHEET = '';
+// If this is empty, the gear page does not offer sharing and nothing is sent anywhere.
+const GEAR_SHEET = 'https://script.google.com/macros/s/AKfycbzI5Ic6mmviRtsHd91PGvPq63Zo6EsqC9jPUaZ4p1q_qhO_HIbbHRSzyV9N_4ZXZKzZ1g/exec';
 
 // Focal lengths look different on different sensor sizes. This is the usual full-frame "crop factor".
 const CROP = { full: 1, apsc: 1.5, canon: 1.6, mft: 2, inch: 2.7 };
