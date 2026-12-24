@@ -230,8 +230,8 @@ function viewGear() {
   const d = Gear.data;
   main.innerHTML = `<div class="wrap page gear"><h1>Your gear</h1><p class="lead">Choose what you own, and the lessons adjust to it. You need only one camera or one phone.</p>
 <div class="btns"><button type="button" class="btn quiet" id="kit">I have the gear from the lessons</button></div><p class="hint">That is a Canon Rebel T3, the 18-55mm and 75-300mm lenses, and a Galaxy S25+.</p>
-<section id="sum" aria-live="polite"></section>
-<section id="cams"><h2>Cameras</h2></section><section id="lenses"><h2>Lenses</h2></section><section id="phones"><h2>Phones</h2><p>Flagship phones released from 2024 to 2026.</p></section><section id="share"></section></div>`;
+<section id="sum" aria-live="polite"></section><section id="share"></section>
+<section id="cams"><h2>Cameras</h2></section><section id="lenses"><h2>Lenses</h2></section><section id="phones"><h2>Phones</h2><p>Flagship phones released from 2024 to 2026.</p></section></div>`;
   const root = $('.gear');
   const has = (kind, id) => d[kind].includes(id);
   const set = (kind, id, on) => {
@@ -347,21 +347,75 @@ async function sendGear(body) {
   const r = await fetch(GEAR_SHEET, { method: 'POST', body: JSON.stringify(body), signal: AbortSignal.timeout(20000) });
   if (!(await r.json()).ok) throw new Error('refused');
 }
+const gearItems = list => [['Main camera', list.camera], ['Other cameras', list.others], ['Lenses', list.lenses], ['Phones', list.phones]]
+  .filter(([, v]) => v.length).map(([n, v]) => `<li>${n}: ${esc([v].flat().join(', '))}</li>`).join('');
+async function shareGear() {
+  const list = gearList(), id = Gear.data.share.id || crypto.randomUUID();
+  await sendGear({ id, ...list });
+  Gear.data.share = { id, sent: JSON.stringify(list), no: false };
+  save();
+}
+const NOT_SENT = 'That did not go through. Check your connection and try again.';
+
 function gearShare(el) {
   if (!GEAR_SHEET) return;
   const d = Gear.data, list = gearList(), now = JSON.stringify(list), s = d.share;
   if (!Gear.chosen() && !s.id) { el.innerHTML = ''; return; }
-  const row = (n, v) => (v.length ? `<li>${n}: ${esc([v].flat().join(', '))}</li>` : '');
   el.innerHTML = `<h2>Share your gear list with the course author</h2><p>This is optional. It shows which gear people learn with, so new lessons can be written for it. Sending it adds one row to the author's Google Sheet, with today's date and exactly this:</p>
-<ul>${row('Main camera', list.camera)}${row('Other cameras', list.others)}${row('Lenses', list.lenses)}${row('Phones', list.phones)}</ul>
+<ul>${gearItems(list)}</ul>
 <p>Your name, notes, photos and progress are not sent. The row has a random code, so that you can change or remove it from this browser later.</p>
 <div class="btns">${s.id && s.sent === now ? '<b>Shared. Thank you!</b>' : `<button type="button" class="btn" id="send">${s.id ? 'Send my changes' : 'Share my gear list'}</button>`}${s.id ? '<button type="button" class="link" id="unsend">Remove my row</button>' : ''}</div><p class="bad" role="alert"></p>`;
-  const run = async (btn, body, done) => {
+  const run = async (btn, job) => {
     btn.disabled = true;
-    try { await sendGear(body); done(); save(); gearShare(el); }
-    catch { btn.disabled = false; $('.bad', el).textContent = 'That did not go through. Check your connection and try again.'; }
+    try { await job(); gearShare(el); }
+    catch { btn.disabled = false; $('.bad', el).textContent = NOT_SENT; }
   };
   const send = $('#send', el), un = $('#unsend', el);
-  if (send) send.onclick = () => { const id = s.id || crypto.randomUUID(); run(send, { id, ...list }, () => { d.share = { id, sent: now }; toast('Sent. Thank you!'); }); };
-  if (un) un.onclick = () => run(un, { id: s.id, remove: true }, () => { d.share = { id: '', sent: '' }; toast('Your row was removed.'); });
+  if (send) send.onclick = () => run(send, async () => { await shareGear(); toast('Sent. Thank you!'); });
+  if (un) un.onclick = () => run(un, async () => { await sendGear({ id: s.id, remove: true }); d.share = { id: '', sent: '', no: true }; save(); toast('Your row was removed.'); });
+}
+
+/* ---------- the invitation to share ---------- */
+
+const invited = new Set(); // places that have already asked during this visit
+
+// Asks on the main page and when a project is started. It stops for good once someone shares or says no.
+// Resolves to true if the visitor should carry on to where they were going.
+function inviteToShare(place) {
+  const s = Gear.data.share, ready = Gear.chosen(), key = `${place} ${ready}`;
+  if (!GEAR_SHEET || s.id || s.no || invited.has(key) || $('dialog[open]')) return Promise.resolve(true);
+  invited.add(key);
+  const box = document.createElement('dialog');
+  box.className = 'invite';
+  box.setAttribute('aria-labelledby', 'invite-title');
+  box.innerHTML = `<button type="button" class="close" aria-label="Close">×</button><h2 id="invite-title" tabindex="-1" autofocus>Help improve these projects</h2>
+${ready ? `<p>Share your gear list with the course author, so new projects can be made for the gear people really own. This is what gets sent, with today's date and a random code:</p><ul>${gearItems(gearList())}</ul>`
+    : '<p>Tell the course author which camera, lenses or phone you use, so new projects can be made for the gear people really own. Choose your gear first. The lessons will adjust to it too.</p>'}
+<p class="hint">Your name, notes and photos are never sent.${ready ? ' You can remove your list later on the Gear page.' : ' Nothing is sent until you press Share.'}</p><p class="bad" role="alert"></p>
+<div class="btns"><button type="button" class="btn yes">${ready ? 'Share my gear list' : 'Choose my gear'}</button><button type="button" class="btn quiet no">No thanks</button></div>`;
+  document.body.append(box);
+  return new Promise(done => {
+    let go = true;
+    const leave = () => { box.close(); };
+    box.onclose = () => { box.remove(); removeEventListener('hashchange', leave); done(go); };
+    addEventListener('hashchange', leave); // the browser's Back button closes it too
+    $('.close', box).onclick = leave;
+    $('.no', box).onclick = () => { s.no = true; save(); leave(); };
+    $('.yes', box).onclick = async e => {
+      if (!ready) { go = false; leave(); location.hash = '#/gear'; return; }
+      e.target.disabled = true;
+      try { await shareGear(); leave(); toast('Sent. Thank you!'); }
+      catch { e.target.disabled = false; $('.bad', box).textContent = NOT_SENT; }
+    };
+    box.showModal();
+  });
+}
+// Opens a project that has not been started yet, after asking.
+function askBeforeStart(e) {
+  const a = e.target.closest?.('a[href^="#/lesson/"]');
+  if (!a || a.closest('.pager, .tabs, #steps') || e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
+  const l = byId(a.hash.split('/')[2]);
+  if (!l || Store.lesson(l.id).opened) return;
+  e.preventDefault();
+  inviteToShare('start').then(go => { if (go) location.hash = a.hash; });
 }

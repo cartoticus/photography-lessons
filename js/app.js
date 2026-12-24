@@ -68,6 +68,7 @@ ${LEVELS.map(v => {
   }).join('')}<ul class="learn" aria-label="Level ${v.n} topics">${v.learn.map(x => `<li>${esc(x)}</li>`).join('')}</ul>${ls.length ? '' : '<p class="count">Projects for this level are still to come.</p>'}</div></article>`;
 }).join('')}</section>`;
   Viewfinder.start(main);
+  inviteToShare('home');
 }
 
 /* ---------- lesson ---------- */
@@ -475,5 +476,6 @@ Store.load();
 if (GEAR_SHEET) $('#privacy').textContent = 'Your progress, notes and photos stay in this browser. Your gear list is sent only if you choose to share it.';
 badge();
 addEventListener('hashchange', route);
+main.addEventListener('click', askBeforeStart);
 addEventListener('storage', e => { if (e.key === KEY) { Store.load(); badge(); } }); // another tab saved
 route();

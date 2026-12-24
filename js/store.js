@@ -24,7 +24,7 @@ const Store = {
       portfolio: { order: Array.isArray(p.order) ? [...new Set(p.order.map(String))] : [], out: obj(p.out), captions: obj(p.captions), title: text(p.title), line: text(p.line) },
       gear: {
         cams: ids(g.cams), lenses: ids(g.lenses), phones: ids(g.phones), main: text(g.main),
-        own: { cams: items(own.cams), lenses: items(own.lenses), phones: items(own.phones) }, share: { id: text(share.id), sent: text(share.sent) },
+        own: { cams: items(own.cams), lenses: items(own.lenses), phones: items(own.phones) }, share: { id: text(share.id), sent: text(share.sent), no: share.no === true },
       },
     };
   },
