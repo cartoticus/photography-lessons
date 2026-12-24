@@ -1,0 +1,35 @@
+{
+  "level": 1, "number": 2,
+  "title": "The Golden Chase",
+  "tagline": "Take one outdoor spot, watch the light change it completely, and build photos with real depth.",
+  "time": "About 2.5 hours",
+  "pdf": "guides/L1-P2_Golden-Chase_Guide.pdf",
+  "keep": 3,
+  "editTask": "I have edited Shots 1, 2 and 3 and two other favorites",
+  "skills": [
+    { "id": "timing", "name": "Timing the light", "redo": "Shots 1 to 3" },
+    { "id": "depth", "name": "Building depth", "redo": "Shots 4 and 7" },
+    { "id": "horizon", "name": "Placing the horizon", "redo": "Shots 5 and 6" },
+    { "id": "nudge", "name": "Exposure compensation", "redo": "Shots 9 and 10" }
+  ],
+  "niches": ["Landscape and prints", "Travel", "Real estate", "Weddings", "Portraits", "Automotive"],
+  "habit": "Back up 3-2-1: three copies, two kinds of storage, one away from home.",
+  "terms": [
+    { "t": "Blue hour", "d": "The 20 to 30 minutes or so after sunset or before sunrise, when the sky glows deep blue." },
+    { "t": "Exposure compensation", "d": "A plus or minus control that makes your next photos brighter or darker than the camera would choose. Like telling the toaster one notch lighter." },
+    { "t": "Silhouette", "d": "A dark shape against a bright background, with no detail inside. A shadow puppet on a wall." },
+    { "t": "Depth sandwich", "d": "Something near, something in the middle and something far, so a flat photo feels deep." },
+    { "t": "White balance", "d": "How the camera decides what counts as white. Set it to Daylight at sunset so the gold stays gold." },
+    { "t": "Triptych", "d": "A set of three pictures shown side by side." }
+  ],
+  "quiz": [
+    { "id": "arrive", "q": "Sunset is at 5:00 pm. You want both golden hour and blue hour. What is the plan?", "right": "Arrive around 3:45 and stay until about 5:30", "wrong": ["Arrive at 5:00 and leave at 5:15", "Arrive at noon and leave at 4:00"], "why": "Golden hour comes before sunset and blue hour comes after it. Arriving 75 minutes early leaves time to find your spots." },
+    { "id": "wb", "q": "Your golden photos keep coming out plain and white. Which setting is the likely cause?", "right": "White balance on Auto", "wrong": ["Quality on Large / Fine", "Grid lines switched on"], "why": "Auto white balance may treat golden light as a mistake and correct it. Daylight, the sun icon, keeps the warmth." },
+    { "id": "silhouette", "q": "You want a tree to be a pure black shape against the sunset. What do you do?", "right": "Set exposure compensation to minus 1 or minus 2", "wrong": ["Set exposure compensation to plus 2", "Use the flash on the tree"], "why": "Going darker removes the detail inside the shape while the bright sky keeps its color." },
+    { "id": "snow", "q": "The camera tries to make every scene medium-bright. So what happens to a field of fresh snow?", "right": "It comes out gray, so nudge toward plus", "wrong": ["It comes out too white, so nudge toward minus", "It comes out perfect"], "why": "The camera sees all that white and darkens it to medium. Telling it one notch brighter brings the snow back." },
+    { "id": "sky", "q": "The sky is dull and gray, but the path in front of you has great shadows. Where does the horizon go?", "right": "On the upper grid line", "wrong": ["On the lower grid line", "Exactly in the middle"], "why": "A high horizon gives most of the frame to the ground, which is the star here." },
+    { "id": "flat", "q": "Your mountain view looks flat in photos. What helps most?", "right": "Crouch so flowers or rocks fill the bottom of the frame", "wrong": ["Zoom in on the sky", "Stand on a chair to remove the foreground"], "why": "Our brains read depth when things overlap at different distances. The near layer is the one people usually forget." },
+    { "id": "puddle", "q": "How do you get a big reflection from a small puddle?", "right": "Put the camera almost on the ground", "wrong": ["Shoot from standing height", "Back away and zoom in"], "why": "The lower the camera, the more of the scene the water reflects toward you." },
+    { "id": "sun", "q": "The sun is still up and in your frame, and the 75-300mm is on the camera. What is the rule?", "right": "Never look at it through the viewfinder", "wrong": ["Look only for a second or two", "It is safe as long as you zoom out"], "why": "The lens concentrates sunlight like a magnifying glass and can injure your eye. Hide the sun behind something or wait until it has set." }
+  ]
+}

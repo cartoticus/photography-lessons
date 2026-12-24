@@ -1,0 +1,42 @@
+{
+  "level": 2, "number": 4,
+  "title": "Freeze, Flow & Blur",
+  "tagline": "Stop time, stretch time and melt backgrounds. Take the camera off autopilot.",
+  "time": "About 3 hours, in parts",
+  "pdf": "guides/L2-P4_Freeze-Flow-Blur_Guide.pdf",
+  "keep": 4,
+  "editTask": "I have edited my best freeze, pan, melted background and light trails",
+  "skills": [
+    { "id": "shutter", "name": "Shutter speed and motion", "redo": "Shots 1 and 2" },
+    { "id": "pan", "name": "Panning", "redo": "Shots 3 and 4" },
+    { "id": "aperture", "name": "Aperture and depth of field", "redo": "Shots 5 to 7" },
+    { "id": "iso", "name": "ISO and grain", "redo": "Shots 8 to 10" },
+    { "id": "manual", "name": "Full manual control", "redo": "Shots 11 and 12" }
+  ],
+  "niches": ["Sports", "Events", "Weddings", "Automotive", "Pets and family"],
+  "habit": "Keep a one-line shoot log: date, project, hours shooting, hours editing, best setting, one lesson.",
+  "terms": [
+    { "t": "Exposure triangle", "d": "Shutter speed, aperture and ISO, the three controls that together set how bright a photo is." },
+    { "t": "Shutter speed", "d": "How long the camera collects light. Short freezes motion, long lets it blur. Like opening a curtain for a moment, or leaving it open." },
+    { "t": "Aperture", "d": "The size of the hole in the lens, written as an f-number. A small number is a big hole. Like the pupil of your eye." },
+    { "t": "ISO", "d": "How much the camera amplifies the light it caught. More amplifying adds grain." },
+    { "t": "Depth of field", "d": "How much of the scene, front to back, looks sharp." },
+    { "t": "Stop", "d": "A doubling or halving of light, like switching from one light bulb to two." },
+    { "t": "Panning", "d": "Swinging the camera along with a moving subject, so it stays sharp while the background streaks." },
+    { "t": "Histogram", "d": "A bar chart of the photo's tones, dark on the left and bright on the right." },
+    { "t": "Tv mode", "d": "You choose the shutter speed and the camera chooses the aperture." },
+    { "t": "Av mode", "d": "You choose the aperture and the camera chooses the shutter speed." },
+    { "t": "AI Servo", "d": "A Canon focus mode that keeps refocusing on a moving subject while you half-press the button." },
+    { "t": "Mask", "d": "An edit limited to one area of the photo, like painter's tape." }
+  ],
+  "quiz": [
+    { "id": "splash", "q": "You want water droplets hanging still in the air. Which shutter speed?", "right": "1/1000", "wrong": ["1/60", "1/15"], "why": "The shorter the time, the less the water can move while the camera is collecting light." },
+    { "id": "pan", "q": "The car is sharp but the street behind it is streaked. How was that done?", "right": "The camera followed the car at a slowish shutter speed", "wrong": ["The camera stayed still at 1/1000", "The camera stayed still at 1/15"], "why": "That is panning. Moving with the car keeps it in the same place in the frame, and the still world smears instead." },
+    { "id": "melt", "q": "Your background is still too sharp at the lowest f-number. What helps with the lenses in this kit?", "right": "Zoom in, get close, and move the background farther away", "wrong": ["Zoom out to 18mm", "Change to f/16"], "why": "Zoom and distance matter even more than the f-number with these lenses. f/16 would sharpen the background." },
+    { "id": "trade", "q": "1/125 at f/8 looks right. You switch to 1/250 to freeze a runner. What keeps the brightness the same?", "right": "Open up to f/5.6", "wrong": ["Close down to f/11", "Change nothing"], "why": "Half the time means half the light. f/5.6 is a hole with twice the area of f/8, so it evens out." },
+    { "id": "blink", "q": "In Tv mode a low f-number is blinking. What is the camera telling you?", "right": "Too dark: raise the ISO or slow the shutter", "wrong": ["Too bright: lower the ISO", "The battery is low"], "why": "The lens is already as wide open as it goes and it still is not enough light. A blinking high number means the opposite." },
+    { "id": "shake", "q": "You are holding the camera at 300mm. Which shutter speed is safest against your own wobble?", "right": "1/500", "wrong": ["1/100", "1/30"], "why": "Long zooms magnify every shake. The guide's safe speeds are about 1/30 at 18mm, 1/100 at 55mm and 1/500 at 300mm." },
+    { "id": "histogram", "q": "Your light-trail photo has a histogram piled up on the left. Is something wrong?", "right": "Probably not, a night photo should lean left", "wrong": ["Yes, every good photo has a hump in the middle", "Yes, the ISO is too low"], "why": "Left means dark tones, and night is mostly dark. The shape should match the scene you meant to shoot." },
+    { "id": "iso", "q": "At a dim indoor party, people are blurry at ISO 400 with the lens wide open. What is the best trade?", "right": "Raise the ISO so the shutter can be faster", "wrong": ["Lower the ISO to 100 for cleaner photos", "Change to f/11"], "why": "A little grain can be softened in editing. A blurry face can't be fixed." }
+  ]
+}

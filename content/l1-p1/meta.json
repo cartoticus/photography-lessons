@@ -1,0 +1,180 @@
+{
+  "level": 1,
+  "number": 1,
+  "title": "The Everyday Hero",
+  "tagline": "Make one ordinary object look like a movie star, using only light, angles and framing.",
+  "time": "About 2 hours",
+  "pdf": "guides/L1-P1_Everyday-Hero_Guide.pdf",
+  "skills": [
+    {
+      "id": "light",
+      "name": "Seeing light direction",
+      "redo": "Shots 1 to 4"
+    },
+    {
+      "id": "framing",
+      "name": "Framing and the rule of thirds",
+      "redo": "Shots 5 to 8"
+    },
+    {
+      "id": "height",
+      "name": "Camera height",
+      "redo": "Shots 9 and 10"
+    },
+    {
+      "id": "lines",
+      "name": "Leading lines",
+      "redo": "Shot 11"
+    },
+    {
+      "id": "edits",
+      "name": "Crop, brightness and warmth",
+      "redo": "the three edits on a new photo"
+    }
+  ],
+  "niches": [
+    "Product",
+    "Food and restaurant",
+    "Brand",
+    "Automotive"
+  ],
+  "habit": "Name every export the same way: date, project, subject, shot number.",
+  "terms": [
+    {
+      "t": "Composition",
+      "d": "Where you place things inside the rectangle of your photo. Like arranging furniture: same furniture, very different feel."
+    },
+    {
+      "t": "Exposure",
+      "d": "How bright or dark the photo turns out. Like filling a glass with water: too little is dark, overflowing is washed-out white."
+    },
+    {
+      "t": "Focal length",
+      "d": "How zoomed in the lens is, in millimetres. A small number sees wide, a big number sees far, like binoculars."
+    },
+    {
+      "t": "Rule of thirds",
+      "d": "Split the frame into nine boxes and put your subject where the lines cross. Those crossings are called power points."
+    },
+    {
+      "t": "Front light",
+      "d": "Light from behind you, falling straight on the subject. Clear and bright, but it hides texture."
+    },
+    {
+      "t": "Side light",
+      "d": "Light from the left or right. Half light, half shadow, which shows shape and texture."
+    },
+    {
+      "t": "Back light",
+      "d": "Light from behind the subject. It gives a glowing edge, and the subject may go dark."
+    },
+    {
+      "t": "Reflector",
+      "d": "Anything pale that bounces light into the shadows. A sheet of white paper counts."
+    },
+    {
+      "t": "Negative space",
+      "d": "Empty area around your subject. Breathing room, like a pause in music."
+    },
+    {
+      "t": "Leading lines",
+      "d": "Roads, fences and edges that walk the viewer's eye to your subject."
+    },
+    {
+      "t": "Flat-lay",
+      "d": "Objects arranged on a surface and shot from straight above."
+    },
+    {
+      "t": "Culling",
+      "d": "Choosing your best few photos out of many, like picking the ripest apples from a basket."
+    },
+    {
+      "t": "Golden hour",
+      "d": "The hour after sunrise or before sunset, when sunlight is low, soft and orange."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "texture",
+      "q": "You want to show the stitching on a leather seat. Where should the window be?",
+      "right": "Off to one side of the seat",
+      "wrong": [
+        "Directly behind you",
+        "Behind the seat, facing you"
+      ],
+      "why": "Side light skims across the surface, so every bump and stitch throws a small shadow. Front light fills those shadows in and hides them."
+    },
+    {
+      "id": "rescue",
+      "q": "Your side-lit photo looks great, but the dark side is too dark. What is the quickest free fix?",
+      "right": "Hold white paper just out of frame on the dark side",
+      "wrong": [
+        "Pop up the flash",
+        "Move the subject to the center of the frame"
+      ],
+      "why": "White paper bounces window light back into the shadow. Flash would flatten the side light you worked for."
+    },
+    {
+      "id": "facing",
+      "q": "A toy car faces right. Which spot usually gives the liveliest photo?",
+      "right": "On a left-hand power point, with space in front of it",
+      "wrong": [
+        "On a right-hand power point, nose near the edge",
+        "Exactly in the middle"
+      ],
+      "why": "Space ahead gives the car somewhere to go. Nose against the edge feels like it is leaving the photo."
+    },
+    {
+      "id": "huge",
+      "q": "How do you make a Hot Wheels car look like a full-size one?",
+      "right": "Rest the camera on the table, level with its wheels",
+      "wrong": [
+        "Stand up and shoot straight down",
+        "Shoot from normal standing height and zoom in"
+      ],
+      "why": "Looking from a low, worm's-eye position is how we see real cars. Looking down tells the viewer it is small."
+    },
+    {
+      "id": "banner",
+      "q": "A shop wants a photo with room for the words \"Summer Sale\". Which idea from this project helps most?",
+      "right": "Negative space",
+      "wrong": [
+        "Filling the frame",
+        "Back light"
+      ],
+      "why": "Plain, empty area gives a designer somewhere to put text. That is why banner photos often look so open."
+    },
+    {
+      "id": "lines",
+      "q": "You found a great fence line. Where does your subject go?",
+      "right": "Where the line ends or meets another line",
+      "wrong": [
+        "As far from the line as possible",
+        "In front of the line's middle, hiding it"
+      ],
+      "why": "The eye travels along a line and lands at its end. Put your subject at the landing spot."
+    },
+    {
+      "id": "zoom",
+      "q": "You walk 30 steps back and zoom to 300mm. What happens to the background?",
+      "right": "It looks closer and softer",
+      "wrong": [
+        "It looks farther away and sharper",
+        "Nothing changes"
+      ],
+      "why": "Standing far back and zooming in makes near and far things look stacked together. Car ads use this a lot."
+    },
+    {
+      "id": "order",
+      "q": "You are editing your Top 3. Which order did the project use?",
+      "right": "Crop, then brightness, then warmth",
+      "wrong": [
+        "Warmth, then brightness, then crop",
+        "Brightness, then warmth, then crop"
+      ],
+      "why": "Cropping first removes things you no longer need to judge. Then you brighten and set the mood for what is left."
+    }
+  ],
+  "keep": 3,
+  "editTask": "I have edited my Top 3"
+}

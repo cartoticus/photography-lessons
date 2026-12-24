@@ -1,0 +1,34 @@
+{
+  "level": 1, "number": 3,
+  "title": "The Car Reveal",
+  "tagline": "Shoot one parked car like it's launch day, and finish with a matching set that tells its story.",
+  "time": "About 2.5 hours",
+  "pdf": "guides/L1-P3_Car-Reveal_Guide.pdf",
+  "keep": 6,
+  "editTask": "I have edited one photo and matched the rest of my set to it",
+  "skills": [
+    { "id": "perspective", "name": "Perspective: where you stand", "redo": "Shots 1 and 2" },
+    { "id": "background", "name": "Clean backgrounds", "redo": "Shots 4 to 6" },
+    { "id": "story", "name": "Telling a story in a set", "redo": "Shots 7 to 12" },
+    { "id": "match", "name": "Matching edits", "redo": "the copy and paste step on three photos" }
+  ],
+  "niches": ["Automotive", "Real estate", "Weddings", "Events", "Brand"],
+  "habit": "Shoot from a written shot list, agreed before the shoot.",
+  "terms": [
+    { "t": "Three-quarter view", "d": "Standing off a corner so you see the end and the side together. Like a portrait with the shoulders turned slightly." },
+    { "t": "Perspective distortion", "d": "Close things look oversized when you stand very near with a wide lens. Your nose in a phone selfie held too close." },
+    { "t": "Establishing shot", "d": "A wide photo that shows where the story happens, like the first view of the city in a movie." },
+    { "t": "Consistency", "d": "Photos in a set share the same brightness, color and feel. A band wearing matching jackets." },
+    { "t": "Master edit", "d": "The one photo you edit fully first, then copy the look from." }
+  ],
+  "quiz": [
+    { "id": "stretch", "q": "Your car photo has a huge front bumper and a tiny back end. The owner wants it to look elegant. What do you change?", "right": "Walk well back and zoom in", "wrong": ["Stay put and zoom in", "Step closer and zoom out"], "why": "Where you stand sets the shape. Zooming from the same spot only crops in on the same stretched look." },
+    { "id": "pole", "q": "A lamp post seems to grow out of the roof. What is the fastest fix?", "right": "Take a step to the side or crouch", "wrong": ["Open Lightroom and erase it later", "Zoom in a little"], "why": "Moving two steps shifts the background behind the car for free, and it saves you editing time." },
+    { "id": "wheels", "q": "You are at a front corner. Which way should the front of the tires point?", "right": "Away from the camera", "wrong": ["Toward the camera", "It makes no difference"], "why": "Steering the tires away turns the rims to face you. Toward the camera, you mostly see black rubber." },
+    { "id": "blob", "q": "There is a bright blob reflected in the door. What do you try first?", "right": "Move until it slides off the panel", "wrong": ["Use the flash to overpower it", "Set exposure compensation to plus 2"], "why": "Paint is a mirror, and light bounces off it like a pool ball. Change your angle and the reflection moves." },
+    { "id": "sizes", "q": "You have five wide photos of the whole car. What does the set need most?", "right": "Some medium shots and close details", "wrong": ["Two more wide photos from other angles", "The same photos in black and white"], "why": "A story needs three sizes: wide shows where, medium shows what, and details show why it is special." },
+    { "id": "focus", "q": "Shooting a front three-quarter view, where should the focus point go?", "right": "The nearest headlight", "wrong": ["The far tail light", "The background"], "why": "The nearest headlight is the eye of the car. If it is soft, the whole photo feels soft." },
+    { "id": "wbset", "q": "Why pick one white balance and keep it for the whole shoot?", "right": "The colors match, so the set is easier to edit", "wrong": ["It makes the photos sharper", "It saves battery"], "why": "On Auto, the color can drift from photo to photo. Locked in, one edit can fit them all." },
+    { "id": "crop", "q": "You copy your master edit to the other photos. Which setting do you usually leave out?", "right": "Crop", "wrong": ["Highlights", "Vibrance"], "why": "Every photo is framed differently, so a copied crop can chop the subject. Light and color are what should match." }
+  ]
+}

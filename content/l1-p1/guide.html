@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Level 1, Project 1: The Everyday Hero</title>
+<style>
+  @page { size: Letter; margin: 0.55in 0.6in; }
+  :root {
+    --ink:#1f2430; --muted:#5b6170; --sun:#f4a52a; --sunsoft:#fff3dc;
+    --sky:#2f7fc1; --skysoft:#e6f1fb; --leaf:#3a9a6a; --leafsoft:#e5f5ec;
+    --berry:#c4456b; --berrysoft:#fbe7ee; --line:#d9dce3;
+  }
+  * { box-sizing:border-box; }
+  body { zoom:0.8; font-family: Inter, "DejaVu Sans", sans-serif; color:var(--ink); font-size:10.5pt; line-height:1.45; margin:0; }
+  h1 { font-family:"Inter Display", Inter, sans-serif; font-size:34pt; line-height:1.05; margin:0 0 6px; letter-spacing:-0.5px; }
+  h2 { font-family:"Inter Display", Inter, sans-serif; font-size:19pt; margin:0 0 4px; letter-spacing:-0.2px; }
+  h3 { font-size:12pt; margin:14px 0 4px; }
+  p { margin:4px 0 8px; }
+  .page { page-break-after: always; }
+  .page:last-child { page-break-after: auto; }
+  .secnum { display:inline-block; background:var(--ink); color:#fff; border-radius:6px; font-weight:700; font-size:9pt; padding:2px 8px; margin-bottom:6px; letter-spacing:0.5px; }
+  .lede { color:var(--muted); font-size:11pt; margin-bottom:12px; }
+  .hero { background:linear-gradient(135deg,#fff3dc 0%,#fde2c4 45%,#e6f1fb 100%); border-radius:18px; padding:26px 28px 22px; margin-bottom:16px; position:relative; overflow:hidden; }
+  .tag { display:inline-block; font-size:8.5pt; font-weight:700; text-transform:uppercase; letter-spacing:1px; padding:3px 9px; border-radius:20px; margin-right:6px; }
+  .t-sun { background:var(--sun); color:#3d2600; } .t-sky{background:var(--sky);color:#fff;} .t-leaf{background:var(--leaf);color:#fff;} .t-berry{background:var(--berry);color:#fff;}
+  .stats { display:flex; gap:10px; margin:14px 0 4px; }
+  .stat { flex:1; background:#fff; border-radius:12px; padding:10px 12px; border:1px solid rgba(0,0,0,0.06); }
+  .stat b { display:block; font-size:8pt; text-transform:uppercase; letter-spacing:0.8px; color:var(--muted); }
+  .stat span { font-size:12.5pt; font-weight:700; }
+  .box { border-radius:12px; padding:12px 14px; margin:10px 0; }
+  .b-sun{background:var(--sunsoft); border-left:5px solid var(--sun);}
+  .b-sky{background:var(--skysoft); border-left:5px solid var(--sky);}
+  .b-leaf{background:var(--leafsoft); border-left:5px solid var(--leaf);}
+  .b-berry{background:var(--berrysoft); border-left:5px solid var(--berry);}
+  .box h4 { margin:0 0 4px; font-size:10.5pt; }
+  .cols { display:flex; gap:14px; } .cols > div { flex:1; }
+  table { width:100%; border-collapse:collapse; font-size:9.6pt; margin:6px 0 8px; }
+  th { text-align:left; background:var(--ink); color:#fff; padding:6px 8px; font-weight:600; }
+  td { padding:6px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  tr:nth-child(even) td { background:#f7f8fa; }
+  .check { list-style:none; padding:0; margin:4px 0; }
+  .check li { padding:3px 0 3px 24px; position:relative; }
+  .check li:before { content:""; position:absolute; left:0; top:5px; width:13px; height:13px; border:2px solid var(--ink); border-radius:3px; }
+  .shot { display:flex; gap:10px; align-items:flex-start; padding:7px 0; border-bottom:1px dashed var(--line); }
+  .shot .n { flex:0 0 28px; height:28px; border-radius:50%; color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; font-size:10pt; }
+  .shot .body { flex:1; } .shot .body b { font-size:10.5pt; }
+  .shot .set { flex:0 0 150px; font-size:8.6pt; color:var(--muted); background:#f4f5f8; border-radius:8px; padding:5px 7px; }
+  .round { font-weight:800; font-size:11pt; margin:12px 0 2px; text-transform:uppercase; letter-spacing:0.8px; }
+  .fig { text-align:center; margin:6px 0 4px; }
+  .fig svg { max-width:100%; }
+  .cap { font-size:8.8pt; color:var(--muted); text-align:center; margin-top:2px; }
+  .term { font-weight:700; color:var(--berry); }
+  .footer-note { font-size:8.5pt; color:var(--muted); margin-top:10px; }
+  .spot { border-radius:16px; padding:16px 18px; background:linear-gradient(135deg,#1f2430,#38405a); color:#fff; margin-top:12px; }
+  .spot h2 { color:#fff; }
+  .spot .k { color:var(--sun); font-weight:700; }
+  .spot table td { border-bottom:1px solid rgba(255,255,255,0.15); color:#fff; }
+  .spot tr:nth-child(even) td { background:rgba(255,255,255,0.05); }
+  .spot th { background:var(--sun); color:#3d2600; }
+  .small { font-size:9pt; }
+  .pill { display:inline-block; background:#fff; border:1.5px solid var(--ink); border-radius:20px; padding:1px 8px; font-size:8.8pt; font-weight:600; margin:1px 2px; }
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1: OVERVIEW ============ -->
+<div class="page">
+  <div class="hero">
+    <div><span class="tag t-sun">Level 1 · Seeing &amp; Playing</span><span class="tag t-sky">Project 1 of the journey</span></div>
+    <h1 style="margin-top:12px">The Everyday Hero</h1>
+    <div style="font-size:13pt; color:#4a3a20; font-weight:500">Make one ordinary object look like a movie star, using nothing but light, angles and where you put it in the frame.</div>
+    <div class="stats">
+      <div class="stat"><b>Difficulty</b><span>&#9733;&#9734;&#9734;&#9734;&#9734; Easy</span></div>
+      <div class="stat"><b>Shoot time</b><span>60–90 min</span></div>
+      <div class="stat"><b>Edit time</b><span>~30 min</span></div>
+      <div class="stat"><b>Shots</b><span>12 + 1 bonus</span></div>
+    </div>
+  </div>
+
+  <span class="secnum">SECTION 1</span>
+  <h2>Your Mission</h2>
+  <p>Pick one small object you like. Since you love cars, a <b>toy or model car</b> is perfect (a Hot Wheels, a Matchbox, a model kit). A sneaker, a mug or a houseplant works too. This is your <b>Everyday Hero</b>. You'll photograph it twelve different ways and discover that <i>the same object</i> can look boring, dramatic, cozy, tiny or heroic depending on three choices you make.</p>
+  <div class="box b-leaf" style="margin-top:4px"><h4>Car &amp; outdoors twist</h4>Rounds 1–2 use your little hero indoors by a window. In Round 3 and the bonus challenge you'll head outside, and you can swap in a <b>real car</b> (yours, or one parked on your street) for the line hunt and the zoom shot.</div>
+
+  <div class="cols">
+    <div class="box b-sun"><h4>Skill 1: Seeing light</h4>Where is the light coming from, and what does it do to your hero? Front, side and back light each tell a different story.</div>
+    <div class="box b-sky"><h4>Skill 2: Framing</h4>Rule of thirds, filling the frame, empty space and camera height. Where you put things changes how they feel.</div>
+    <div class="box b-leaf"><h4>Skill 3: Leading lines</h4>Using edges, roads and fences as "arrows" that walk the viewer's eye straight to your hero.</div>
+  </div>
+  <div class="box b-berry"><h4>Skill 4: Your first edits</h4>Crop, brighten and warm up your three favorite shots. Small moves, big difference.</div>
+
+  <h3>Three words you'll meet (in plain English)</h3>
+  <table>
+    <tr><th style="width:22%">Word</th><th>What it means</th><th style="width:34%">Everyday analogy</th></tr>
+    <tr><td class="term">Composition</td><td>Where you place things inside the rectangle of your photo.</td><td>Arranging furniture in a room. Same furniture, very different feel.</td></tr>
+    <tr><td class="term">Exposure</td><td>How bright or dark the photo turns out, based on how much light the camera collects.</td><td>Filling a glass with water. Too little is dark (underexposed), overflowing is washed-out white (overexposed).</td></tr>
+    <tr><td class="term">Focal length</td><td>How "zoomed in" your lens is, measured in mm. Smaller number = wider view; bigger = closer view.</td><td>18mm is your naked eyes taking in the room. 300mm is a pair of binoculars.</td></tr>
+  </table>
+  <p class="footer-note">Rules are tools, not laws. If a "wrong" shot looks cool, it's a happy accident. Keep it!</p>
+</div>
+
+<!-- ============ PAGE 2: GEAR ============ -->
+<div class="page">
+  <span class="secnum">SECTION 2</span>
+  <h2>Gear Checklist</h2>
+  <p class="lede">Built only around what you already own. Nothing on this page needs to be bought.</p>
+
+  <div class="cols">
+    <div>
+      <h3>Your kit for this project</h3>
+      <ul class="check">
+        <li><b>Canon Rebel T3</b> with a charged battery and an SD card with space</li>
+        <li><b>EF-S 18–55mm</b> lens: your main lens for 11 of the 12 shots</li>
+        <li><b>EF 75–300mm</b> lens: just for Shot 12, the "spy zoom"</li>
+        <li><b>Samsung Galaxy S25+</b>: for the bonus "twin shot"</li>
+        <li><b>Adobe Lightroom</b> for editing (phone or computer)</li>
+        <li>Your <b>Everyday Hero</b> object</li>
+        <li>A table or windowsill <b>near a window</b> in daytime</li>
+        <li>A white sheet of paper or a white towel (free light-bouncer!)</li>
+        <li>A way to move photos to your phone or computer: the T3's USB cable or your computer's SD card slot</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Set up the Canon T3 (5 minutes)</h3>
+      <table class="small">
+        <tr><th>Setting</th><th>Set it to</th></tr>
+        <tr><td>Mode dial</td><td><b>P</b> (Program). The camera picks brightness for you, but you keep control of the flash. Think "automatic transmission with the radio unlocked."</td></tr>
+        <tr><td>Flash</td><td>Keep the pop-up flash <b>closed</b>. We want window light.</td></tr>
+        <tr><td>ISO</td><td><b>AUTO</b> (ISO arrow button on the back). ISO is how "sensitive" the camera is to light. We'll master it in Level 2.</td></tr>
+        <tr><td>Image quality</td><td>Menu &gt; Quality &gt; <b>Large / Fine JPEG</b> (the smooth quarter-circle icon with "L")</td></tr>
+        <tr><td>Grid lines</td><td>Menu &gt; Live View function settings &gt; Grid display &gt; <b>Grid 1</b>. Then press the Live View button (next to the viewfinder) to see the tic-tac-toe grid on the screen.</td></tr>
+        <tr><td>Lens switch</td><td>AF on, and Stabilizer (IS) <b>On</b> if your lens has it.</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <h3>Set up the Galaxy S25+ (1 minute)</h3>
+  <p>Camera app &gt; gear icon (Settings) &gt; turn on <b>Grid lines</b> (choose 3×3). Stay in regular <b>Photo</b> mode on the 1× lens.</p>
+
+  <div class="box b-sky">
+    <h4>Editing app: Adobe Lightroom</h4>
+    The cheat sheet uses <b>Lightroom</b>. The steps work the same on the phone app and the desktop app (same panel names). If you use <b>Lightroom Classic</b> on a computer, the matching steps are listed too. Lightroom can import straight from the T3's SD card on a computer, so no extra gadgets needed.</div>
+
+  <div class="box b-berry">
+    <h4>Optional Upgrades / Pro Recommendations (never required)</h4>
+    <table class="small" style="margin:4px 0 0">
+      <tr><th>Upgrade</th><th>Why a pro might use it</th><th>How to get the same result now</th></tr>
+      <tr><td>White foam board (about $3 at a craft store)</td><td>A bigger, stiffer bounce card for brightening shadows.</td><td>White paper, a white towel or a pizza-box lid.</td></tr>
+      <tr><td>USB-C SD card reader (about $15)</td><td>Pops photos from the T3's card straight into Lightroom on your Galaxy for editing anywhere.</td><td>T3 USB cable to a computer, then copy to your phone.</td></tr>
+      <tr><td>Canon EF 50mm f/1.8 STM "nifty fifty"</td><td>Blurrier, creamier backgrounds for product shots. (A Level 2 &amp; 3 topic.)</td><td>Zoom the 18–55 to 55mm, get close, and keep the background far away.</td></tr>
+      <tr><td>Small tripod</td><td>Keeps the camera rock-steady and framing identical between shots.</td><td>Brace the camera on a stack of books, or tuck your elbows into your ribs.</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- ============ PAGE 3: DIAGRAMS A ============ -->
+<div class="page">
+  <span class="secnum">SECTION 3</span>
+  <h2>Visual Field Guide</h2>
+  <p class="lede">Five pictures worth a thousand words. Glance at these before each round.</p>
+
+  <h3>A. The Rule of Thirds: a tic-tac-toe board on your screen</h3>
+  <div class="cols" style="align-items:center">
+    <div class="fig" style="flex:1.2">
+      <svg width="380" height="253" viewBox="0 0 330 220" xmlns="http://www.w3.org/2000/svg">
+        <defs><linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe2b0"/><stop offset="1" stop-color="#ffc98a"/></linearGradient></defs>
+        <rect x="0" y="0" width="330" height="220" rx="10" fill="url(#sky1)"/>
+        <rect x="0" y="150" width="330" height="70" fill="#c98b5a"/>
+        <!-- mug at lower right intersection -->
+        <g transform="translate(205,100)">
+          <rect x="-22" y="0" width="44" height="52" rx="6" fill="#2f7fc1"/>
+          <path d="M22 12 q18 0 18 16 q0 16 -18 16" fill="none" stroke="#2f7fc1" stroke-width="7"/>
+          <path d="M-10 -8 q4 -10 0 -18 M2 -8 q4 -10 0 -18 M14 -8 q4 -10 0 -18" stroke="#fff" stroke-width="2.5" fill="none" opacity="0.8"/>
+        </g>
+        <g stroke="#1f2430" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.7">
+          <line x1="110" y1="0" x2="110" y2="220"/><line x1="220" y1="0" x2="220" y2="220"/>
+          <line x1="0" y1="73" x2="330" y2="73"/><line x1="0" y1="147" x2="330" y2="147"/>
+        </g>
+        <g fill="#c4456b"><circle cx="110" cy="73" r="7"/><circle cx="220" cy="73" r="7"/><circle cx="110" cy="147" r="7"/><circle cx="220" cy="147" r="7" stroke="#fff" stroke-width="3"/></g>
+        <text x="236" y="170" font-family="Inter" font-size="11" font-weight="700" fill="#1f2430">power point!</text>
+      </svg>
+    </div>
+    <div style="flex:1">
+      <p>Split the frame into 9 boxes. The four spots where the lines cross are <b>power points</b>. Putting your hero on one of them (instead of dead center) usually feels more natural and lively, like a person sitting off to one side of a sofa rather than perfectly in the middle.</p>
+      <p>Bonus tip: put the horizon or table edge on a <i>line</i>, not through the middle.</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:22px">B. Which way is the light coming from? (bird's-eye view of your table)</h3>
+  <div class="fig">
+    <svg width="700" height="230" viewBox="0 0 640 210" xmlns="http://www.w3.org/2000/svg" font-family="Inter">
+      <!-- three panels -->
+      <g id="p">
+      </g>
+      <!-- Panel 1 front -->
+      <g transform="translate(0,0)">
+        <rect x="5" y="5" width="200" height="200" rx="12" fill="#fff3dc"/>
+        <circle cx="105" cy="55" r="16" fill="#2f7fc1"/>
+        <rect x="90" y="115" width="30" height="20" rx="3" fill="#1f2430"/><circle cx="105" cy="113" r="6" fill="#1f2430"/>
+        <path d="M45 158 L86 76 M165 158 L124 76" stroke="#f4a52a" stroke-width="3" marker-end="url(#ar)"/>
+        <rect x="20" y="160" width="170" height="14" fill="#9fd0f5" stroke="#2f7fc1"/><text x="105" y="171" text-anchor="middle" font-size="9" fill="#1f4e78">WINDOW (behind you)</text>
+        <text x="105" y="196" text-anchor="middle" font-size="9" fill="#5b6170">you (back to window)</text>
+      </g>
+      <g transform="translate(215,0)">
+        <rect x="5" y="5" width="200" height="200" rx="12" fill="#e6f1fb"/>
+        <rect x="20" y="40" width="14" height="130" fill="#9fd0f5" stroke="#2f7fc1"/><text x="27" y="110" text-anchor="middle" font-size="9" fill="#1f4e78" transform="rotate(-90 27 110)">WINDOW</text>
+        <path d="M38 80 L82 100 M38 110 L82 110 M38 140 L82 120" stroke="#f4a52a" stroke-width="3" marker-end="url(#ar)"/>
+        <circle cx="105" cy="110" r="16" fill="#2f7fc1"/><path d="M105 94 A16 16 0 0 1 105 126 Z" fill="#163e60"/>
+        <rect x="90" y="160" width="30" height="20" rx="3" fill="#1f2430"/><circle cx="105" cy="158" r="6" fill="#1f2430"/>
+        <text x="105" y="198" text-anchor="middle" font-size="9" fill="#5b6170">you (window at your side)</text>
+      </g>
+      <g transform="translate(430,0)">
+        <rect x="5" y="5" width="200" height="200" rx="12" fill="#fbe7ee"/>
+        <rect x="20" y="20" width="170" height="14" fill="#9fd0f5" stroke="#2f7fc1"/><text x="105" y="31" text-anchor="middle" font-size="9" fill="#1f4e78">WINDOW</text>
+        <path d="M70 36 L96 88 M140 36 L114 88" stroke="#f4a52a" stroke-width="3" marker-end="url(#ar)"/>
+        <circle cx="105" cy="110" r="22" fill="#ffd27a" opacity="0.6"/><circle cx="105" cy="110" r="16" fill="#163e60"/>
+        <rect x="90" y="160" width="30" height="20" rx="3" fill="#1f2430"/><circle cx="105" cy="158" r="6" fill="#1f2430"/>
+        <text x="105" y="198" text-anchor="middle" font-size="9" fill="#5b6170">you (facing the window)</text>
+      </g>
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#f4a52a"/></marker></defs>
+    </svg>
+  </div>
+  <div class="cols small" style="text-align:center">
+    <div><b>FRONT LIGHT</b><br>Bright, flat, clear. Like a passport photo. Shows everything, hides texture.</div>
+    <div><b>SIDE LIGHT</b><br>Half light, half shadow. Shows shape and texture. The "dramatic" one.</div>
+    <div><b>BACK LIGHT</b><br>A glowing rim around the edges. Dreamy and moody. Your hero may go dark; that's OK!</div>
+  </div>
+</div>
+
+<!-- ============ PAGE 4: DIAGRAMS B ============ -->
+<div class="page">
+  <h3 style="margin-top:0">C. Camera height changes the story</h3>
+  <div class="fig">
+    <svg width="640" height="170" viewBox="0 0 640 170" xmlns="http://www.w3.org/2000/svg" font-family="Inter">
+      <line x1="10" y1="140" x2="630" y2="140" stroke="#c98b5a" stroke-width="4"/>
+      <!-- hero mug in middle -->
+      <g transform="translate(320,108)"><rect x="-16" y="0" width="32" height="32" rx="4" fill="#2f7fc1"/><path d="M16 8 q12 0 12 10 q0 10 -12 10" fill="none" stroke="#2f7fc1" stroke-width="5"/></g>
+      <!-- bird's eye camera -->
+      <g transform="translate(320,22)"><rect x="-16" y="-10" width="32" height="20" rx="3" fill="#1f2430"/><circle cx="0" cy="12" r="6" fill="#1f2430"/></g>
+      <line x1="320" y1="36" x2="320" y2="100" stroke="#3a9a6a" stroke-width="2.5" stroke-dasharray="5 4"/>
+      <text x="360" y="28" font-size="11" font-weight="700" fill="#3a9a6a">BIRD'S EYE: looking straight down.</text>
+      <text x="360" y="42" font-size="10" fill="#5b6170">Neat, graphic, "flat-lay" Instagram style.</text>
+      <!-- eye level -->
+      <g transform="translate(150,124)"><rect x="-16" y="-10" width="32" height="20" rx="3" fill="#1f2430"/><circle cx="18" cy="0" r="6" fill="#1f2430"/></g>
+      <line x1="176" y1="124" x2="296" y2="124" stroke="#f4a52a" stroke-width="2.5" stroke-dasharray="5 4"/>
+      <text x="40" y="96" font-size="11" font-weight="700" fill="#b06f00">EYE LEVEL</text>
+      <text x="40" y="110" font-size="10" fill="#5b6170">Honest, friendly, "face to face."</text>
+      <!-- worm's eye -->
+      <g transform="translate(500,140) rotate(-25)"><rect x="-16" y="-10" width="32" height="20" rx="3" fill="#1f2430"/><circle cx="-18" cy="0" r="6" fill="#1f2430"/></g>
+      <line x1="478" y1="128" x2="345" y2="110" stroke="#c4456b" stroke-width="2.5" stroke-dasharray="5 4"/>
+      <text x="470" y="92" font-size="11" font-weight="700" fill="#c4456b">WORM'S EYE: camera on the table.</text>
+      <text x="470" y="106" font-size="10" fill="#5b6170">Makes small things look HUGE.</text>
+    </svg>
+  </div>
+
+  <h3>D. Leading lines: arrows that point at your hero</h3>
+  <div class="cols" style="align-items:center">
+    <div class="fig" style="flex:1.1">
+      <svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+        <rect width="320" height="200" rx="10" fill="#e6f1fb"/>
+        <rect y="90" width="320" height="110" fill="#d9e8c8"/>
+        <polygon points="40,200 280,200 175,92 145,92" fill="#b8a48d"/>
+        <g stroke="#fff" stroke-width="3" stroke-dasharray="12 8"><line x1="160" y1="200" x2="160" y2="94"/></g>
+        <line x1="40" y1="200" x2="145" y2="92" stroke="#c4456b" stroke-width="3"/>
+        <line x1="280" y1="200" x2="175" y2="92" stroke="#c4456b" stroke-width="3"/>
+        <g transform="translate(160,74)"><rect x="-9" y="0" width="18" height="20" rx="3" fill="#2f7fc1"/></g>
+        <text x="186" y="80" font-family="Inter" font-size="11" font-weight="700" fill="#1f2430">your hero</text>
+      </svg>
+    </div>
+    <div style="flex:1">
+      <p>Lines in a photo act like a runway: the viewer's eye "lands" wherever they lead. Look for table edges, sidewalk cracks, fences, rows of books, hallways, stair rails.</p>
+      <p>The trick: put your hero <b>where the lines end or meet</b>, and get your camera low so the lines start near the bottom corners.</p>
+    </div>
+  </div>
+
+  <h3>E. Your two lenses, by how much they "see"</h3>
+  <div class="fig">
+    <svg width="640" height="150" viewBox="0 0 640 150" xmlns="http://www.w3.org/2000/svg" font-family="Inter">
+      <g transform="translate(40,75)"><rect x="-14" y="-10" width="28" height="20" rx="3" fill="#1f2430"/></g>
+      <path d="M54 75 L600 5 L600 145 Z" fill="#3a9a6a" opacity="0.18"/>
+      <path d="M54 75 L600 45 L600 105 Z" fill="#f4a52a" opacity="0.3"/>
+      <path d="M54 75 L600 66 L600 84 Z" fill="#c4456b" opacity="0.55"/>
+      <text x="610" y="16" font-size="11" font-weight="700" fill="#3a9a6a" text-anchor="end">18mm: the whole room</text>
+      <text x="610" y="42" font-size="11" font-weight="700" fill="#b06f00" text-anchor="end">55mm: about what your eyes focus on</text>
+      <text x="610" y="64" font-size="11" font-weight="700" fill="#c4456b" text-anchor="end">300mm: binoculars</text>
+      <text x="70" y="140" font-size="9.5" fill="#5b6170">18–55mm lens covers green to orange · 75–300mm lens covers the narrow pink beam</text>
+    </svg>
+  </div>
+</div>
+
+<!-- ============ PAGE 5: SHOT LIST ============ -->
+<div class="page">
+  <span class="secnum">SECTION 4</span>
+  <h2>Mission Brief: The Shot List</h2>
+  <p class="lede">Daytime, near a window. Lamps off for Rounds 1 and 2. Take as many tries as you like for each shot, then star your favorite.</p>
+
+  <div class="round" style="color:#b06f00">Round 1 · Light Detective (18–55mm at about 35–55mm)</div>
+  <div class="shot"><div class="n" style="background:var(--sun)">1</div><div class="body"><b>Front light.</b> Stand with your back to the window, hero in front of you. Notice how bright and flat it looks.</div><div class="set">Diagram B, panel 1. Eye level.</div></div>
+  <div class="shot"><div class="n" style="background:var(--sun)">2</div><div class="body"><b>Side light.</b> Walk around so the window is to your left or right. Watch shadows appear on one side.</div><div class="set">Diagram B, panel 2. Same distance as Shot 1.</div></div>
+  <div class="shot"><div class="n" style="background:var(--sun)">3</div><div class="body"><b>Back light.</b> Face the window with the hero between you and it. Look for a glowing edge.</div><div class="set">If it's too dark, that's normal. Shot 4 fixes it.</div></div>
+  <div class="shot"><div class="n" style="background:var(--sun)">4</div><div class="body"><b>The bounce rescue.</b> Repeat Shot 2, but hold your white paper or towel on the shadow side, just out of frame. Watch the shadow soften. You just used a <span class="term">reflector</span>: a mirror for light that fills in dark areas, like the sun bouncing off a snowy driveway.</div><div class="set">Hold the camera with one hand on the grip, or prop the paper against a mug.</div></div>
+
+  <div class="round" style="color:#2f7fc1">Round 2 · The Frame Game (use Live View grid)</div>
+  <div class="shot"><div class="n" style="background:var(--sky)">5</div><div class="body"><b>Dead center.</b> Put the hero right in the middle box. This is your "before" photo.</div><div class="set">Pick whichever light you liked best in Round 1.</div></div>
+  <div class="shot"><div class="n" style="background:var(--sky)">6</div><div class="body"><b>Power point.</b> Same setup, but slide the hero onto a power point. Leave empty space on the side it's "facing" (the handle side of a mug, the toe of a shoe).</div><div class="set">Diagram A.</div></div>
+  <div class="shot"><div class="n" style="background:var(--sky)">7</div><div class="body"><b>Fill the frame.</b> Zoom to 55mm and step in until the hero fills the screen edge to edge. Find texture: scratches, stitching, logos.</div><div class="set">If it won't focus, step back a little. The 18–55 focuses as close as about 10 inches.</div></div>
+  <div class="shot"><div class="n" style="background:var(--sky)">8</div><div class="body"><b>Tiny in a big world.</b> Zoom out to 18mm and make the hero small, surrounded by lots of empty space. This is <span class="term">negative space</span>: breathing room, like a pause in music.</div><div class="set">Hero on a power point again.</div></div>
+  <div class="shot"><div class="n" style="background:var(--sky)">9</div><div class="body"><b>Worm's eye.</b> Rest the camera on the table, lens at the hero's "feet." Make it look like a skyscraper.</div><div class="set">Diagram C. Live View screen helps here.</div></div>
+  <div class="shot"><div class="n" style="background:var(--sky)">10</div><div class="body"><b>Bird's eye.</b> Stand over it and shoot straight down. Add 2–3 small "props" around it (keys, a napkin, a pen) to make a little flat-lay story.</div><div class="set">Watch your own shadow. Shift so it isn't in the photo.</div></div>
+
+  <div class="round" style="color:#3a9a6a">Round 3 · Line Hunt (take your hero outside or into a hallway)</div>
+  <div class="shot"><div class="n" style="background:var(--leaf)">11</div><div class="body"><b>Follow the lines.</b> Find a line that leads somewhere: a sidewalk, curb, fence, parking-space stripe, the edge of a long table. Place the hero where the line ends. Get low. <i>Car option:</i> crouch at a real car's front corner and let its body line or a curb lead along the side to the far headlight.</div><div class="set">Diagram D. 18–24mm makes lines stretch dramatically.</div></div>
+  <div class="shot"><div class="n" style="background:var(--leaf)">12</div><div class="body"><b>Spy zoom.</b> Swap to the <b>75–300mm</b>. Set the hero on a wall or step, walk 30+ steps back, zoom to 300mm and fill the frame. Notice the background looks closer and softer. <i>Car option:</i> do the same with a real car from across a parking lot. This "squished" look is a favorite in car ads.</div><div class="set">Hold very still and exhale as you press. Long zooms show every wobble.</div></div>
+
+  <div class="box b-berry" style="margin-top:10px"><h4>Bonus 13 · The Twin Shot</h4>Recreate your favorite shot from today with the Galaxy S25+ (grid on). Same spot, same angle. Later, compare: what's different?</div>
+</div>
+
+<!-- ============ PAGE 6: EDITING ============ -->
+<div class="page">
+  <span class="secnum">SECTION 5</span>
+  <h2>Editing Cheat Sheet</h2>
+  <p class="lede">Pick your <b>3 favorite shots</b>. For each one, do just three moves in this order: Crop, Brightness, Warmth. That's it.</p>
+
+  <div class="fig">
+    <svg width="640" height="150" viewBox="0 0 640 150" xmlns="http://www.w3.org/2000/svg" font-family="Inter">
+      <g transform="translate(10,10)">
+        <rect width="190" height="130" rx="12" fill="#e6f1fb"/>
+        <text x="16" y="26" font-size="13" font-weight="800" fill="#2f7fc1">1 · CROP</text>
+        <rect x="30" y="42" width="130" height="74" fill="none" stroke="#1f2430" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <rect x="55" y="54" width="90" height="56" fill="none" stroke="#2f7fc1" stroke-width="3"/>
+        <g stroke="#2f7fc1" stroke-width="1" opacity="0.6"><line x1="85" y1="54" x2="85" y2="110"/><line x1="115" y1="54" x2="115" y2="110"/><line x1="55" y1="73" x2="145" y2="73"/><line x1="55" y1="91" x2="145" y2="91"/></g>
+      </g>
+      <text x="214" y="80" font-size="26" fill="#5b6170">→</text>
+      <g transform="translate(240,10)">
+        <rect width="190" height="130" rx="12" fill="#fff3dc"/>
+        <text x="16" y="26" font-size="13" font-weight="800" fill="#b06f00">2 · BRIGHTNESS</text>
+        <line x1="20" y1="75" x2="170" y2="75" stroke="#d9dce3" stroke-width="6" stroke-linecap="round"/>
+        <line x1="95" y1="75" x2="125" y2="75" stroke="#f4a52a" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="125" cy="75" r="10" fill="#fff" stroke="#f4a52a" stroke-width="3"/>
+        <text x="20" y="106" font-size="10" fill="#5b6170">dark</text><text x="170" y="106" font-size="10" fill="#5b6170" text-anchor="end">bright</text>
+        <text x="95" y="124" font-size="10" fill="#b06f00" text-anchor="middle">small nudges: +10 to +25</text>
+      </g>
+      <text x="444" y="80" font-size="26" fill="#5b6170">→</text>
+      <g transform="translate(470,10)">
+        <defs><linearGradient id="wb" x1="0" x2="1"><stop offset="0" stop-color="#7fb6e8"/><stop offset="0.5" stop-color="#eeeeee"/><stop offset="1" stop-color="#f4a52a"/></linearGradient></defs>
+        <rect width="160" height="130" rx="12" fill="#fbe7ee"/>
+        <text x="16" y="26" font-size="13" font-weight="800" fill="#c4456b">3 · WARMTH</text>
+        <rect x="18" y="68" width="124" height="14" rx="7" fill="url(#wb)"/>
+        <circle cx="96" cy="75" r="10" fill="#fff" stroke="#c4456b" stroke-width="3"/>
+        <text x="18" y="106" font-size="10" fill="#2f7fc1">cool / blue</text><text x="142" y="106" font-size="10" fill="#b06f00" text-anchor="end">warm / gold</text>
+      </g>
+    </svg>
+  </div>
+
+  <table>
+    <tr><th style="width:17%">Move</th><th>Lightroom (phone app or desktop)</th><th>Lightroom Classic (if that's your version)</th><th style="width:24%">Car-photo tip</th></tr>
+    <tr><td><b>1. Crop</b><br><span class="small">Trim the edges so the hero lands on a power point and distractions vanish.</span></td><td>Open photo &gt; <b>Crop</b> &gt; pick <b>Aspect</b> (try 4:5 for Instagram) &gt; drag the corners. Tap/click the grid to see thirds.</td><td><b>Develop</b> module &gt; Crop tool (press <b>R</b>) &gt; pick Aspect &gt; drag. Press <b>O</b> to cycle overlays until you see the thirds grid.</td><td>Use <b>Straighten</b> in Crop so the road or horizon is level. A tilted car looks like it's sliding off the page.</td></tr>
+    <tr><td><b>2. Brightness</b><br><span class="small">Make the hero look like it's had its coffee.</span></td><td><b>Light</b> &gt; <b>Exposure</b>. Then <b>Shadows</b> +20 to open up dark areas, and <b>Highlights</b> −20 if the sky or shiny paint is too bright.</td><td><b>Basic</b> panel &gt; <b>Exposure</b>, then <b>Shadows</b> and <b>Highlights</b>.</td><td>Pull <b>Highlights</b> down to rescue glare on chrome and windshields.</td></tr>
+    <tr><td><b>3. Warmth</b><br><span class="small">Shift the mood. Warm = cozy morning. Cool = crisp winter.</span></td><td><b>Color</b> &gt; <b>Temp</b> slider (left = blue, right = gold).</td><td><b>Basic</b> panel &gt; <b>Temp</b>.</td><td>Cool tones feel sleek and modern (sports cars). Warm feels classic and nostalgic (vintage cars).</td></tr>
+  </table>
+
+  <div class="cols">
+    <div class="box b-sun"><h4>The "too much" test</h4>After each slider, push it way too far on purpose, then pull it back until it looks natural. It's like seasoning soup: taste, then adjust.</div>
+    <div class="box b-leaf"><h4>Before / after</h4>Lightroom phone: tap and hold the photo to see the original. Desktop: press <b>\</b> (backslash) to flip between before and after. Screenshot both for your records!</div>
+  </div>
+
+  <div class="box b-sky">
+    <h4>Founder Habit #1: name your files like a pro</h4>
+    In Lightroom, put this project in its own <b>Album</b> (or <b>Collection</b> in Classic), give your Top 3 a <b>star rating</b>, and name your exports like this:<br>
+    <span style="font-family:'JetBrains Mono',monospace; font-size:10pt">2026-12-20_L1P1_everyday-hero_06.jpg</span><br>
+    <span class="small">Date first (so files sort themselves), then project, then subject, then shot number. Every client-facing photographer does a version of this.</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 7: CRITIQUE + BUSINESS ============ -->
+<div class="page">
+  <span class="secnum">SECTION 6</span>
+  <h2>Self-Critique &amp; Bonus Challenge</h2>
+  <div class="cols">
+    <div>
+      <h3>Review your 12 shots</h3>
+      <ul class="check">
+        <li>Can I name where the light came from in each photo?</li>
+        <li>Which light (front, side, back) made my hero look best? Why?</li>
+        <li>Does Shot 6 (power point) feel livelier than Shot 5 (center)?</li>
+        <li>Is the hero sharp? (Zoom in on the back screen to check.)</li>
+        <li>Is anything distracting in the background or at the edges?</li>
+        <li>In Shot 11, does my eye follow the line to the hero?</li>
+        <li>Which camera height (Shots 9 and 10) changed the mood most?</li>
+        <li>Did any "mistake" turn out cool? (Keep it. Happy accident!)</li>
+      </ul>
+      <h3>Pick your Top 3</h3>
+      <p>Choosing your best few out of many is called <span class="term">culling</span>, like picking the ripest apples from a basket. Professionals cull every single job, so you're already practicing a pro skill.</p>
+    </div>
+    <div>
+      <div class="box b-berry" style="margin-top:14px">
+        <h4>Level Up Challenge: "Golden Hour Rematch"</h4>
+        <p>Golden hour is the hour after sunrise or before sunset, when sunlight is low, soft and orange, like the world got a warm filter for free.</p>
+        <p>Take your favorite composition outdoors at golden hour and reshoot it. Try:</p>
+        <ul style="margin:4px 0; padding-left:18px">
+          <li>Back light with the sun low behind your hero for a glowing rim</li>
+          <li>A long shadow as a leading line</li>
+          <li>Phone vs. Canon side by side</li>
+        </ul>
+        <p class="small" style="margin-top:6px">Extra credit: make a 3-photo "story" (hero arrives, hero in action, hero at rest).</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="spot">
+    <span class="secnum" style="background:var(--sun); color:#3d2600">SECTION 7</span>
+    <h2>Business Spotlight: Product Photography</h2>
+    <p>What you did today (one object, controlled light, clean composition, flat-lays, simple edits) is the <span class="k">core of product photography</span>. Every small business selling online needs photos of its stuff: bakeries, candle makers, Etsy shops, local boutiques, restaurants and real-estate agents.</p>
+    <table class="small">
+      <tr><th>Today's skill</th><th>Where clients pay for it</th></tr>
+      <tr><td>Side light + reflector (Shots 2 &amp; 4)</td><td>Showing texture on jewelry, leather, food, handmade goods</td></tr>
+      <tr><td>Bird's-eye flat-lay (Shot 10)</td><td>Instagram and menu photos for cafés, brands and subscription boxes</td></tr>
+      <tr><td>Negative space (Shot 8)</td><td>Website banners and ads, where designers need empty space for text</td></tr>
+      <tr><td>Consistent crop and warmth</td><td>Online stores where every product photo has to match</td></tr>
+    </table>
+    <p class="small" style="margin-top:8px"><span class="k">Niches that rely on this:</span> e-commerce / product, food &amp; restaurant, brand photography, and <b>automotive</b>. Car dealerships, detailers, custom shops and private sellers all need cars shot with flattering side light, clean backgrounds and strong lines. That's today's project, just bigger.<br>
+    <span class="k">Noticing what clients pay for:</span> next time you're on Etsy or a local shop's Instagram, ask yourself "is this photo front, side or back lit?" You've started thinking like a pro.</p>
+  </div>
+</div>
+
+</body>
+</html>
