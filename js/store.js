@@ -5,10 +5,11 @@ const PHOTO_DB = 'photography-lessons';
 const BOX_DAYS = [1, 3, 7, 16, 35]; // days until a practice question returns
 
 const Store = {
-  data: { lessons: {}, cards: {}, habits: {} },
+  data: null,
   works: true,
 
   load() {
+    this.data = this.clean({});
     try {
       const saved = JSON.parse(localStorage.getItem(KEY) || 'null');
       if (saved) this.data = this.clean(saved);
@@ -16,7 +17,11 @@ const Store = {
   },
   clean(d) {
     const obj = v => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
-    return { lessons: obj(d.lessons), cards: obj(d.cards), habits: obj(d.habits) };
+    const text = v => (typeof v === 'string' ? v : ''), p = obj(d.portfolio); // saves from before the portfolio have none
+    return {
+      lessons: obj(d.lessons), cards: obj(d.cards), habits: obj(d.habits),
+      portfolio: { order: Array.isArray(p.order) ? [...new Set(p.order.map(String))] : [], out: obj(p.out), captions: obj(p.captions), title: text(p.title), line: text(p.line) },
+    };
   },
   save() {
     try { localStorage.setItem(KEY, JSON.stringify(this.data)); this.works = true; }

@@ -48,6 +48,7 @@ function viewPath() {
   const go = next ? (p.started ? p.next.tab : 'mission') : '';
   main.innerHTML = `
 <section class="hero"><div class="wrap">
+  <blockquote class="motto"><b><mark>Rules are tools, not laws.</mark></b> If a "wrong" shot looks cool, it's a happy accident. <b>Keep it!</b></blockquote>
   <div><h1>Learn photography by going out and shooting</h1>
   ${next ? `<p>${p.started ? 'Pick up where you left off' : 'Your next project'}: <b>${esc(next.title)}</b>. ${esc(next.tagline)}</p>
   <a class="btn" href="#/lesson/${next.id}/${go}">${p.started ? `Continue: ${p.next.name.toLowerCase()}` : 'Start the project'}</a>`
@@ -81,7 +82,7 @@ function loadText(id) {
   });
 }
 
-async function viewLesson(id, tab = 'mission') {
+async function viewLesson(id, tab = 'mission', part) {
   const l = byId(id);
   if (!l || !TABS.some(t => t[0] === tab)) return viewMissing();
   const here = location.hash;
@@ -108,6 +109,7 @@ async function viewLesson(id, tab = 'mission') {
   drawSteps(l);
   enhance(l, tab);
   ({ edit: extraEdit, review: extraReview, quiz: extraQuiz, business: extraBusiness }[tab])?.(l);
+  if (tab === 'review' && part === 'portfolio') $('#portfolio').scrollIntoView();
 }
 
 function drawSteps(l) {
@@ -241,11 +243,13 @@ function extraEdit(l) {
 }
 
 function extraReview(l) {
-  const s = Store.lesson(l.id);
+  const s = Store.lesson(l.id), advice = $('#body .portfolio');
+  advice?.remove(); // it moves next to the photos it talks about
   $('#extra').innerHTML = `
 <h2>Your Top ${l.keep}</h2><p>Add your favorites here. They are saved in this browser only.</p>
 <div class="top3">${Array.from({ length: l.keep }, (_, i) => `<div class="slot" data-i="${i}"><label class="pic" for="f${i}"><span>Add photo ${i + 1}</span></label><input type="file" accept="image/*" id="f${i}">
 <label for="cap${i}">What works in this one?</label><input type="text" id="cap${i}" maxlength="200" value="${esc(s.captions[i])}"><button type="button" class="link" hidden>Remove photo</button></div>`).join('')}</div>
+<section id="portfolio"></section>
 <h2>How do these skills feel?</h2><p>Be honest. "Shaky" just tells you what to play with next.</p>
 <div class="rates">${l.skills.map(k => `<fieldset><legend>${esc(k.name)}</legend>${[1, 2, 3].map(n => `<label><input type="radio" name="r-${esc(k.id)}" value="${n}"${s.ratings[k.id] === n ? ' checked' : ''}><span>${RATE[n]}</span></label>`).join('')}</fieldset>`).join('')}</div>
 <h2>How was it?</h2>
@@ -253,6 +257,7 @@ function extraReview(l) {
 <p class="hint">1 is a chore, 5 is "I would do this all day". These scores build your niche compass.</p>
 <div class="notes"><div><label for="loved">What did you enjoy most?</label><textarea id="loved" rows="3">${esc(s.loved)}</textarea></div><div><label for="least">What did you enjoy least?</label><textarea id="least" rows="3">${esc(s.least)}</textarea></div><div><label for="accident">Any happy accidents or questions?</label><textarea id="accident" rows="3">${esc(s.accident)}</textarea></div></div>`;
   const ex = $('#extra');
+  const photosChanged = portfolioPicker(l, $('#portfolio'), advice);
   ex.addEventListener('change', e => {
     const t = e.target, was = progress(l).done;
     if (t.name === 'fun') s.fun = +t.value;
@@ -274,16 +279,8 @@ function extraReview(l) {
       if (url) { $('img', pic).src = url; $('img', pic).alt = `Your photo ${+slot.dataset.i + 1}`; }
       rm.hidden = !url;
     };
-    file.onchange = async () => {
-      if (!file.files[0]) return;
-      let url;
-      try { url = await Photos.shrink(file.files[0]); }
-      catch { file.value = ''; return toast('That file could not be opened. Export it from Lightroom as a JPEG and try again.'); }
-      try { await Photos.put(key, url); show(url); }
-      catch { toast('This browser could not save the photo. It may be out of space or in private browsing.'); }
-      file.value = '';
-    };
-    rm.onclick = async () => { await Photos.del(key); show(null); };
+    file.onchange = () => takePhoto(file, 1400, async url => { await Photos.put(key, url); show(url); photosChanged(); });
+    rm.onclick = async () => { await Photos.del(key); show(null); photosChanged(); };
     try { show(await Photos.get(key)); } catch { /* photos unavailable, the rest of the page still works */ }
   });
 }
@@ -393,12 +390,14 @@ function viewNotebook(part) {
   const ranked = Object.entries(niches).map(([n, v]) => ({ n, avg: v.reduce((a, b) => a + b) / v.length, k: v.length })).sort((a, b) => b.avg - a.avg || b.k - a.k);
   const habits = LESSONS.filter(l => Store.data.habits[l.id]);
   main.innerHTML = `<div class="wrap page"><h1>Notebook</h1>
+<section id="folio"></section>
 ${open.length ? `<section><h2>Your projects</h2>${open.map(l => `<article class="entry"><div><h3>${esc(l.title)}</h3><p class="count">${progress(l).pct}% done</p><div class="btns"><button class="btn quiet" data-copy="${l.id}">Copy recap for my mentor</button><a class="link" href="#/lesson/${l.id}/review">Edit notes</a></div></div><div class="strip" data-strip="${l.id}"></div></article>`).join('')}</section>`
     : `<p class="lead">Your photos, notes and skill ratings collect here once you start a project.</p><a class="btn" href="#/lesson/${LESSONS[0]?.id}/mission">Start the first project</a>`}
 <div class="two"><section><h2>Skills</h2>${skills.length ? `<div class="skills">${skills.map(x => `<div><span>${esc(x.k.name)}</span>${bar(x.r / 3 * 100, RATE[x.r])}<small>${RATE[x.r]}</small></div>`).join('')}</div>${shaky.length ? `<p><b>Worth another play:</b> ${shaky.map(x => `<a href="#/lesson/${x.l.id}/shoot">${esc(x.k.name.toLowerCase())}</a> (redo ${esc(x.k.redo.replace(/^S/, 's'))})`).join(', ')}.</p>` : ''}` : '<p>Rate your skills in a project\'s Review step to see them here.</p>'}</section>
 <section><h2>Niche compass</h2>${ranked.length ? `<p>Kinds of work that use what you have enjoyed so far${ranked.every(x => x.k === 1) ? '. It is early, so treat this as a hint' : ''}.</p><div class="skills">${ranked.map(x => `<div><span>${esc(x.n)}</span>${bar(x.avg / 5 * 100, `${x.avg.toFixed(1)} out of 5`)}<small>${x.avg.toFixed(1)} of 5, ${x.k} project${x.k > 1 ? 's' : ''}</small></div>`).join('')}</div>` : '<p>Score how much fun each project was, and this will show which photography businesses might suit you.</p>'}
 ${habits.length ? `<h2>Founder habits</h2><ul>${habits.map(l => `<li>${esc(l.habit)}</li>`).join('')}</ul>` : ''}</section></div>
 <section id="backup"><h2>Back up or move to another device</h2><p>Your phone and computer keep separate progress. Save a backup on one and load it on the other. Loading replaces what is there.</p><div class="btns"><button class="btn quiet" id="out">Save a backup file</button><label class="btn quiet" for="in">Load a backup file</label><input type="file" id="in" accept=".json,application/json"></div><div id="confirm"></div></section></div>`;
+  portfolioGrid($('#folio'));
   $$('[data-copy]').forEach(b => { b.onclick = async () => {
     const text = recap(byId(b.dataset.copy));
     try { await navigator.clipboard.writeText(text); toast('Recap copied. Paste it to your mentor with your best photos.'); }
@@ -457,16 +456,16 @@ function viewMissing() { main.innerHTML = '<div class="wrap page"><h1>That page 
 let first = true;
 async function route() {
   if (location.hash === '#main') return;
-  const [view = '', a, b] = location.hash.replace(/^#\/?/, '').split('/');
-  const nav = view === 'lesson' || !view ? 'path' : view;
+  const [view = '', a, b, c] = location.hash.replace(/^#\/?/, '').split('/');
+  const nav = view === 'lesson' || !view ? 'path' : view === 'portfolio' ? 'notebook' : view;
   $$('[data-nav]').forEach(x => { if (x.dataset.nav === nav) x.setAttribute('aria-current', 'page'); else x.removeAttribute('aria-current'); });
   // Moving between parts of a lesson keeps the tabs in view instead of jumping back to the top.
   const head = view === 'lesson' && $('.lesson-head');
   const y = head ? head.offsetTop + head.offsetHeight - (getComputedStyle($('.top')).position === 'sticky' ? $('.top').offsetHeight : 0) : 0;
-  const views = { '': viewPath, lesson: () => viewLesson(a, b), practice: viewPractice, notebook: () => viewNotebook(a), glossary: viewGlossary };
+  const views = { '': viewPath, lesson: () => viewLesson(a, b, c), practice: viewPractice, notebook: () => viewNotebook(a), portfolio: viewPortfolio, glossary: viewGlossary };
   await (Object.hasOwn(views, view) ? views[view] : viewMissing)();
   document.title = [$('h1')?.textContent, 'Photography lessons'].filter(Boolean).join(' | ');
-  if (view === 'notebook' && a) return;
+  if (view === 'notebook' && a || c) return;
   if (!first) { scrollTo(0, Math.min(y, scrollY || 0)); main.focus({ preventScroll: true }); }
   first = false;
 }
