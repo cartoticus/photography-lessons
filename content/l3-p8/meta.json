@@ -1,0 +1,35 @@
+{
+  "level": 3, "number": 8,
+  "title": "The Dream Machine",
+  "tagline": "Paint with light, turn trees into brushstrokes, and photograph a ghost.",
+  "time": "About 3 hours, over two evenings",
+  "pdf": "guides/L3-P8_Dream-Machine_Guide.pdf",
+  "keep": 3,
+  "editTask": "I have edited my Top 3 and one beautiful mistake",
+  "skills": [
+    { "id": "bokeh", "name": "Making light circles", "redo": "Shots 1 to 3" },
+    { "id": "icm", "name": "Moving the camera on purpose", "redo": "Shots 4 to 6" },
+    { "id": "long", "name": "Long exposures", "redo": "Shots 7 to 9" },
+    { "id": "paint", "name": "Light painting", "redo": "Shots 10 to 12" }
+  ],
+  "niches": ["Fine art", "Automotive", "Events", "Portraits"],
+  "habit": "Keep a swipe file of images you love, each with one reason why.",
+  "terms": [
+    { "t": "Bokeh", "d": "The look of the blurry parts of a photo, especially soft light circles. Say BOH-keh." },
+    { "t": "ICM", "d": "Intentional camera movement: moving the camera during the shot, like dragging a brush through wet paint." },
+    { "t": "Long exposure", "d": "A shutter speed of about a second or more." },
+    { "t": "Light painting", "d": "Lighting a dark scene by hand while the shutter is open. Spray paint made of light." },
+    { "t": "Bulb", "d": "A setting where the shutter stays open as long as the button is held." },
+    { "t": "Limited edition", "d": "Prints sold in a fixed number, usually numbered and signed. Once they are gone, no more are made." }
+  ],
+  "quiz": [
+    { "id": "circles", "q": "You want big glowing circles behind a flower. Where should the street lights be?", "right": "Far behind the flower", "wrong": ["Right next to the flower", "Behind you, lighting the flower"], "why": "Close subject, distant lights, long zoom and the lowest f-number. The more distance behind, the bigger the circles." },
+    { "id": "hotspot", "q": "Your light-painted car has one patch that is far too bright. What went wrong?", "right": "The flashlight stopped moving there", "wrong": ["The ISO was too low", "The camera was on a support"], "why": "Light builds up wherever the beam rests. Keep it moving the whole time." },
+    { "id": "painter", "q": "You walk through your own light painting but don't show up. Why?", "right": "No light touched you for long enough to record", "wrong": ["The camera focused on the car", "The self-timer removed you"], "why": "In the dark, only what the light touches appears. Dark clothes and keeping out of the beam finish the trick." },
+    { "id": "ghost", "q": "How do you make yourself a see-through ghost in a 10-second exposure?", "right": "Stand still for about half of it, then leave", "wrong": ["Run across the frame once, quickly", "Stand still for the full 10 seconds"], "why": "Half the time records you and the other half records the background through you. Stay throughout and you look solid." },
+    { "id": "silk", "q": "Your silky waterfall photo is just a white mush. What would help most?", "right": "Include a rock or something steady", "wrong": ["Move the camera as well", "Use an even longer shutter"], "why": "One sharp thing gives the eye a place to rest and makes the blur look deliberate." },
+    { "id": "beach", "q": "You are swiping the camera at a beach horizon. Which direction?", "right": "Side to side", "wrong": ["Up and down", "In circles"], "why": "Follow the lines of the scene. Horizons run sideways and trees run up and down." },
+    { "id": "hunt", "q": "It is dark and the lens hunts instead of taking the photo. What is the routine?", "right": "Focus with a light on, then switch the lens to MF", "wrong": ["Switch to AI Servo", "Raise the f-number until it works"], "why": "Autofocus needs light. Once focus is set, MF stops the camera from searching again." },
+    { "id": "bright", "q": "Your 30-second light painting is too bright all over. What can you change?", "right": "Walk faster or use a higher f-number", "wrong": ["Walk slower or use a lower f-number", "Turn the camera's stabilizer on"], "why": "Less time under the beam or a smaller opening both let in less light." }
+  ]
+}

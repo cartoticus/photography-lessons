@@ -1,0 +1,36 @@
+{
+  "level": 3, "number": 9,
+  "title": "The Eight-Frame Story",
+  "tagline": "Follow one person doing something they love, and tell it in eight photos with no words needed.",
+  "time": "About 3.5 hours",
+  "pdf": "guides/L3-P9_Eight-Frame-Story_Guide.pdf",
+  "keep": 8,
+  "editTask": "I have chosen my eight, matched them with my own preset and put them in order",
+  "skills": [
+    { "id": "cover", "name": "Covering a scene", "redo": "Shots 4 to 7" },
+    { "id": "moment", "name": "Catching the moment", "redo": "Shots 8 and 9" },
+    { "id": "people", "name": "Putting people at ease", "redo": "Shot 3" },
+    { "id": "order", "name": "Putting photos in order", "redo": "the three-frame version" },
+    { "id": "preset", "name": "Making a preset", "redo": "the preset steps on an older set" }
+  ],
+  "niches": ["Brand", "Weddings", "Pets and family", "Events", "Nonprofits"],
+  "habit": "Send the people you photograph three to five finished photos within a week, with a thank-you.",
+  "terms": [
+    { "t": "Photo essay", "d": "A set of photos that tells a story in order, like a comic strip without speech bubbles." },
+    { "t": "Sequence", "d": "Several views of one action, the way a film cuts between angles." },
+    { "t": "Decisive moment", "d": "The split second when everything lines up. The top of a jump." },
+    { "t": "Preset", "d": "A saved set of edits you can apply in one click. A favorite spice mix in a jar." },
+    { "t": "Candid", "d": "A photo of someone acting naturally, not posing." },
+    { "t": "Retainer", "d": "An agreed fee for regular work, such as a set number of photos every month." }
+  ],
+  "quiz": [
+    { "id": "missing", "q": "You are covering a baker. You have hands, a portrait and an over-the-shoulder shot. What is missing from the four angles?", "right": "A wide view of the bakery", "wrong": ["Another close-up of the hands", "A black and white version"], "why": "Hands show what they do, the face shows who, over the shoulder shows what they see, and wide shows where." },
+    { "id": "pretty", "q": "A beautiful photo doesn't fit the feeling of your story. What do you do?", "right": "Leave it out of the set", "wrong": ["Open the story with it", "Edit it in a completely different style"], "why": "One photo that doesn't belong weakens the rest. Save it for something else." },
+    { "id": "preset", "q": "Which setting should you leave out when saving your preset?", "right": "Exposure", "wrong": ["Grain", "Color grading"], "why": "Exposure, white balance, crop and masks change from photo to photo. A preset should carry the look, not the corrections." },
+    { "id": "similar", "q": "Two wide shots sit side by side in your story and it drags. What is the fix?", "right": "Follow the wide one with a close one", "wrong": ["Add a third wide shot", "Make both of them bigger"], "why": "Changing size gives the story rhythm. Two similar photos in a row feel like a hiccup." },
+    { "id": "stiff", "q": "Your subject is stiff in front of the camera. What does the guide suggest first?", "right": "Put the camera down and chat about their work", "wrong": ["Use the flash to keep things quick", "Tell them to act natural"], "why": "People relax when they talk about what they love. The first ten minutes without a camera pay off later." },
+    { "id": "kid", "q": "Your story includes a neighbor's 14-year-old. Who do you ask before sharing it?", "right": "A parent or guardian", "wrong": ["Only the 14-year-old", "Nobody, if it was shot outdoors"], "why": "For anyone under 18, get permission from a parent or guardian. Take photos down if anyone asks later." },
+    { "id": "test", "q": "How do you test whether the order works?", "right": "Show the eight to someone and let them tell you the story", "wrong": ["Explain the story while they look", "Sort them by the time they were taken"], "why": "If the viewer gets lost without your help, you have found the photo to move or replace." },
+    { "id": "shutter", "q": "In Av mode indoors, the shutter drops to 1/40 while a person is moving. What do you change?", "right": "Raise the ISO", "wrong": ["Raise the f-number", "Lower the ISO"], "why": "The guide says to stay above 1/125 for people. More ISO lets the camera pick a faster shutter, while a higher f-number would slow it further." }
+  ]
+}

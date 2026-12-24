@@ -958,5 +958,475 @@ const LESSONS = [
     "why": "RAW files are much bigger, so the camera has to pause sooner. For long bursts, JPEG keeps going longer."
    }
   ]
+ },
+ {
+  "id": "l3-p7",
+  "shots": 12,
+  "level": 3,
+  "number": 7,
+  "title": "Shape the Light",
+  "tagline": "Build a photo studio out of a window, a lamp and things from the kitchen drawer.",
+  "time": "About 3 hours, in parts",
+  "pdf": "guides/L3-P7_Shape-the-Light_Guide.pdf",
+  "keep": 3,
+  "editTask": "I have edited three favorites with three different moods",
+  "skills": [
+   {
+    "id": "soft",
+    "name": "Hard and soft light",
+    "redo": "Shots 1, 2 and 6"
+   },
+   {
+    "id": "shape",
+    "name": "Adding white, adding black",
+    "redo": "Shots 3 and 4"
+   },
+   {
+    "id": "lamp",
+    "name": "Placing one light",
+    "redo": "Shots 5, 7 and 8"
+   },
+   {
+    "id": "flash",
+    "name": "Taming flash",
+    "redo": "Shots 9 and 10"
+   },
+   {
+    "id": "key",
+    "name": "Low key and high key",
+    "redo": "Shots 11 and 12"
+   }
+  ],
+  "niches": [
+   "Product",
+   "Food and restaurant",
+   "Portraits",
+   "Brand"
+  ],
+  "habit": "Keep a lighting notebook: sketch the subject, camera, light and cards for every shot you like.",
+  "terms": [
+   {
+    "t": "Hard light",
+    "d": "Light from a small or faraway source, with crisp shadow edges. Direct sun or a bare bulb."
+   },
+   {
+    "t": "Soft light",
+    "d": "Light from a big or close source, with gentle shadow edges. A cloudy sky or a curtained window."
+   },
+   {
+    "t": "Diffuser",
+    "d": "Something see-through that spreads light and softens shadows, like a lampshade or a cloud over the sun."
+   },
+   {
+    "t": "Negative fill",
+    "d": "Using something black to deepen shadows. Like closing the curtains on one side of a room."
+   },
+   {
+    "t": "Rim light",
+    "d": "Light from behind that outlines the subject, like the glow around a cloud hiding the sun."
+   },
+   {
+    "t": "Falloff",
+    "d": "How quickly light fades with distance, like the warmth of a campfire as you step back."
+   },
+   {
+    "t": "Low key",
+    "d": "A photo made mostly of dark tones, like a mystery film."
+   },
+   {
+    "t": "High key",
+    "d": "A photo made mostly of bright tones, like a yogurt commercial."
+   },
+   {
+    "t": "Dodge and burn",
+    "d": "Brightening some areas and darkening others by hand to guide the eye."
+   }
+  ],
+  "quiz": [
+   {
+    "id": "sun",
+    "q": "The sun is enormous. So why does it make such hard shadows?",
+    "right": "It is so far away that it acts like a tiny light",
+    "wrong": [
+     "It is too bright to be soft",
+     "Its light is too warm"
+    ],
+    "why": "What counts is how big the light looks from where your subject is. Clouds spread the sun across the whole sky, which is why they soften it."
+   },
+   {
+    "id": "soften",
+    "q": "Your lamp gives harsh shadows and you own nothing to soften it. What works?",
+    "right": "Point it at a white wall and use the bounce",
+    "wrong": [
+     "Move it farther from the subject",
+     "Lower the ISO"
+    ],
+    "why": "The wall becomes the light, and it is big. Moving the lamp away makes it look smaller, so the shadows get harder."
+   },
+   {
+    "id": "black",
+    "q": "A white mug on a white table looks shapeless. What do you try?",
+    "right": "Black card just out of frame on one side",
+    "wrong": [
+     "White card on both sides",
+     "A second lamp from the front"
+    ],
+    "why": "Black takes light away, so an edge darkens and the shape appears. More white would flatten it further."
+   },
+   {
+    "id": "falloff",
+    "q": "You want the background to go dark without touching it. What do you do?",
+    "right": "Move the lamp closer to the subject and expose for the subject",
+    "wrong": [
+     "Move the lamp back toward the camera",
+     "Add white cards around the subject"
+    ],
+    "why": "Light fades fast. Double the distance gives a quarter of the light, so a close lamp leaves the background far behind."
+   },
+   {
+    "id": "manual",
+    "q": "Why does this project use M on the mode dial?",
+    "right": "So the brightness stays put when you move the light",
+    "wrong": [
+     "Because the flash needs it",
+     "Because it gives sharper photos"
+    ],
+    "why": "In automatic modes the camera cancels out your changes. In M, what you see is what the light did."
+   },
+   {
+    "id": "noon",
+    "q": "A friend stands with their back to the midday sun and their face is dark. Which fix came from this project?",
+    "right": "Pop-up flash with tissue, power turned down",
+    "wrong": [
+     "Pop-up flash at full power, up close",
+     "Negative fill with a black T-shirt"
+    ],
+    "why": "A little softened flash lifts the shadow without looking like flash. Black fabric would make the face darker."
+   },
+   {
+    "id": "mix",
+    "q": "One side of your subject is blue and the other is orange. What happened?",
+    "right": "Window light and a warm bulb were mixed",
+    "wrong": [
+     "The lens needs correcting",
+     "The ISO was too high"
+    ],
+    "why": "Daylight is blue compared with a household bulb. White balance can only fix one of them, so use a single source unless you want the mix."
+   },
+   {
+    "id": "add",
+    "q": "Your one-light photo feels nearly right. What is the working order the guide suggests?",
+    "right": "Look first, then add one card only if it is needed",
+    "wrong": [
+     "Add a second light, then a third",
+     "Turn the room lights back on"
+    ],
+    "why": "Every light adds shadows and confusion. Professionals often take lights away."
+   }
+  ]
+ },
+ {
+  "id": "l3-p8",
+  "shots": 12,
+  "level": 3,
+  "number": 8,
+  "title": "The Dream Machine",
+  "tagline": "Paint with light, turn trees into brushstrokes, and photograph a ghost.",
+  "time": "About 3 hours, over two evenings",
+  "pdf": "guides/L3-P8_Dream-Machine_Guide.pdf",
+  "keep": 3,
+  "editTask": "I have edited my Top 3 and one beautiful mistake",
+  "skills": [
+   {
+    "id": "bokeh",
+    "name": "Making light circles",
+    "redo": "Shots 1 to 3"
+   },
+   {
+    "id": "icm",
+    "name": "Moving the camera on purpose",
+    "redo": "Shots 4 to 6"
+   },
+   {
+    "id": "long",
+    "name": "Long exposures",
+    "redo": "Shots 7 to 9"
+   },
+   {
+    "id": "paint",
+    "name": "Light painting",
+    "redo": "Shots 10 to 12"
+   }
+  ],
+  "niches": [
+   "Fine art",
+   "Automotive",
+   "Events",
+   "Portraits"
+  ],
+  "habit": "Keep a swipe file of images you love, each with one reason why.",
+  "terms": [
+   {
+    "t": "Bokeh",
+    "d": "The look of the blurry parts of a photo, especially soft light circles. Say BOH-keh."
+   },
+   {
+    "t": "ICM",
+    "d": "Intentional camera movement: moving the camera during the shot, like dragging a brush through wet paint."
+   },
+   {
+    "t": "Long exposure",
+    "d": "A shutter speed of about a second or more."
+   },
+   {
+    "t": "Light painting",
+    "d": "Lighting a dark scene by hand while the shutter is open. Spray paint made of light."
+   },
+   {
+    "t": "Bulb",
+    "d": "A setting where the shutter stays open as long as the button is held."
+   },
+   {
+    "t": "Limited edition",
+    "d": "Prints sold in a fixed number, usually numbered and signed. Once they are gone, no more are made."
+   }
+  ],
+  "quiz": [
+   {
+    "id": "circles",
+    "q": "You want big glowing circles behind a flower. Where should the street lights be?",
+    "right": "Far behind the flower",
+    "wrong": [
+     "Right next to the flower",
+     "Behind you, lighting the flower"
+    ],
+    "why": "Close subject, distant lights, long zoom and the lowest f-number. The more distance behind, the bigger the circles."
+   },
+   {
+    "id": "hotspot",
+    "q": "Your light-painted car has one patch that is far too bright. What went wrong?",
+    "right": "The flashlight stopped moving there",
+    "wrong": [
+     "The ISO was too low",
+     "The camera was on a support"
+    ],
+    "why": "Light builds up wherever the beam rests. Keep it moving the whole time."
+   },
+   {
+    "id": "painter",
+    "q": "You walk through your own light painting but don't show up. Why?",
+    "right": "No light touched you for long enough to record",
+    "wrong": [
+     "The camera focused on the car",
+     "The self-timer removed you"
+    ],
+    "why": "In the dark, only what the light touches appears. Dark clothes and keeping out of the beam finish the trick."
+   },
+   {
+    "id": "ghost",
+    "q": "How do you make yourself a see-through ghost in a 10-second exposure?",
+    "right": "Stand still for about half of it, then leave",
+    "wrong": [
+     "Run across the frame once, quickly",
+     "Stand still for the full 10 seconds"
+    ],
+    "why": "Half the time records you and the other half records the background through you. Stay throughout and you look solid."
+   },
+   {
+    "id": "silk",
+    "q": "Your silky waterfall photo is just a white mush. What would help most?",
+    "right": "Include a rock or something steady",
+    "wrong": [
+     "Move the camera as well",
+     "Use an even longer shutter"
+    ],
+    "why": "One sharp thing gives the eye a place to rest and makes the blur look deliberate."
+   },
+   {
+    "id": "beach",
+    "q": "You are swiping the camera at a beach horizon. Which direction?",
+    "right": "Side to side",
+    "wrong": [
+     "Up and down",
+     "In circles"
+    ],
+    "why": "Follow the lines of the scene. Horizons run sideways and trees run up and down."
+   },
+   {
+    "id": "hunt",
+    "q": "It is dark and the lens hunts instead of taking the photo. What is the routine?",
+    "right": "Focus with a light on, then switch the lens to MF",
+    "wrong": [
+     "Switch to AI Servo",
+     "Raise the f-number until it works"
+    ],
+    "why": "Autofocus needs light. Once focus is set, MF stops the camera from searching again."
+   },
+   {
+    "id": "bright",
+    "q": "Your 30-second light painting is too bright all over. What can you change?",
+    "right": "Walk faster or use a higher f-number",
+    "wrong": [
+     "Walk slower or use a lower f-number",
+     "Turn the camera's stabilizer on"
+    ],
+    "why": "Less time under the beam or a smaller opening both let in less light."
+   }
+  ]
+ },
+ {
+  "id": "l3-p9",
+  "shots": 12,
+  "level": 3,
+  "number": 9,
+  "title": "The Eight-Frame Story",
+  "tagline": "Follow one person doing something they love, and tell it in eight photos with no words needed.",
+  "time": "About 3.5 hours",
+  "pdf": "guides/L3-P9_Eight-Frame-Story_Guide.pdf",
+  "keep": 8,
+  "editTask": "I have chosen my eight, matched them with my own preset and put them in order",
+  "skills": [
+   {
+    "id": "cover",
+    "name": "Covering a scene",
+    "redo": "Shots 4 to 7"
+   },
+   {
+    "id": "moment",
+    "name": "Catching the moment",
+    "redo": "Shots 8 and 9"
+   },
+   {
+    "id": "people",
+    "name": "Putting people at ease",
+    "redo": "Shot 3"
+   },
+   {
+    "id": "order",
+    "name": "Putting photos in order",
+    "redo": "the three-frame version"
+   },
+   {
+    "id": "preset",
+    "name": "Making a preset",
+    "redo": "the preset steps on an older set"
+   }
+  ],
+  "niches": [
+   "Brand",
+   "Weddings",
+   "Pets and family",
+   "Events",
+   "Nonprofits"
+  ],
+  "habit": "Send the people you photograph three to five finished photos within a week, with a thank-you.",
+  "terms": [
+   {
+    "t": "Photo essay",
+    "d": "A set of photos that tells a story in order, like a comic strip without speech bubbles."
+   },
+   {
+    "t": "Sequence",
+    "d": "Several views of one action, the way a film cuts between angles."
+   },
+   {
+    "t": "Decisive moment",
+    "d": "The split second when everything lines up. The top of a jump."
+   },
+   {
+    "t": "Preset",
+    "d": "A saved set of edits you can apply in one click. A favorite spice mix in a jar."
+   },
+   {
+    "t": "Candid",
+    "d": "A photo of someone acting naturally, not posing."
+   },
+   {
+    "t": "Retainer",
+    "d": "An agreed fee for regular work, such as a set number of photos every month."
+   }
+  ],
+  "quiz": [
+   {
+    "id": "missing",
+    "q": "You are covering a baker. You have hands, a portrait and an over-the-shoulder shot. What is missing from the four angles?",
+    "right": "A wide view of the bakery",
+    "wrong": [
+     "Another close-up of the hands",
+     "A black and white version"
+    ],
+    "why": "Hands show what they do, the face shows who, over the shoulder shows what they see, and wide shows where."
+   },
+   {
+    "id": "pretty",
+    "q": "A beautiful photo doesn't fit the feeling of your story. What do you do?",
+    "right": "Leave it out of the set",
+    "wrong": [
+     "Open the story with it",
+     "Edit it in a completely different style"
+    ],
+    "why": "One photo that doesn't belong weakens the rest. Save it for something else."
+   },
+   {
+    "id": "preset",
+    "q": "Which setting should you leave out when saving your preset?",
+    "right": "Exposure",
+    "wrong": [
+     "Grain",
+     "Color grading"
+    ],
+    "why": "Exposure, white balance, crop and masks change from photo to photo. A preset should carry the look, not the corrections."
+   },
+   {
+    "id": "similar",
+    "q": "Two wide shots sit side by side in your story and it drags. What is the fix?",
+    "right": "Follow the wide one with a close one",
+    "wrong": [
+     "Add a third wide shot",
+     "Make both of them bigger"
+    ],
+    "why": "Changing size gives the story rhythm. Two similar photos in a row feel like a hiccup."
+   },
+   {
+    "id": "stiff",
+    "q": "Your subject is stiff in front of the camera. What does the guide suggest first?",
+    "right": "Put the camera down and chat about their work",
+    "wrong": [
+     "Use the flash to keep things quick",
+     "Tell them to act natural"
+    ],
+    "why": "People relax when they talk about what they love. The first ten minutes without a camera pay off later."
+   },
+   {
+    "id": "kid",
+    "q": "Your story includes a neighbor's 14-year-old. Who do you ask before sharing it?",
+    "right": "A parent or guardian",
+    "wrong": [
+     "Only the 14-year-old",
+     "Nobody, if it was shot outdoors"
+    ],
+    "why": "For anyone under 18, get permission from a parent or guardian. Take photos down if anyone asks later."
+   },
+   {
+    "id": "test",
+    "q": "How do you test whether the order works?",
+    "right": "Show the eight to someone and let them tell you the story",
+    "wrong": [
+     "Explain the story while they look",
+     "Sort them by the time they were taken"
+    ],
+    "why": "If the viewer gets lost without your help, you have found the photo to move or replace."
+   },
+   {
+    "id": "shutter",
+    "q": "In Av mode indoors, the shutter drops to 1/40 while a person is moving. What do you change?",
+    "right": "Raise the ISO",
+    "wrong": [
+     "Raise the f-number",
+     "Lower the ISO"
+    ],
+    "why": "The guide says to stay above 1/125 for people. More ISO lets the camera pick a faster shutter, while a higher f-number would slow it further."
+   }
+  ]
  }
 ];

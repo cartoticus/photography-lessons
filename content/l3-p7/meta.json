@@ -1,0 +1,39 @@
+{
+  "level": 3, "number": 7,
+  "title": "Shape the Light",
+  "tagline": "Build a photo studio out of a window, a lamp and things from the kitchen drawer.",
+  "time": "About 3 hours, in parts",
+  "pdf": "guides/L3-P7_Shape-the-Light_Guide.pdf",
+  "keep": 3,
+  "editTask": "I have edited three favorites with three different moods",
+  "skills": [
+    { "id": "soft", "name": "Hard and soft light", "redo": "Shots 1, 2 and 6" },
+    { "id": "shape", "name": "Adding white, adding black", "redo": "Shots 3 and 4" },
+    { "id": "lamp", "name": "Placing one light", "redo": "Shots 5, 7 and 8" },
+    { "id": "flash", "name": "Taming flash", "redo": "Shots 9 and 10" },
+    { "id": "key", "name": "Low key and high key", "redo": "Shots 11 and 12" }
+  ],
+  "niches": ["Product", "Food and restaurant", "Portraits", "Brand"],
+  "habit": "Keep a lighting notebook: sketch the subject, camera, light and cards for every shot you like.",
+  "terms": [
+    { "t": "Hard light", "d": "Light from a small or faraway source, with crisp shadow edges. Direct sun or a bare bulb." },
+    { "t": "Soft light", "d": "Light from a big or close source, with gentle shadow edges. A cloudy sky or a curtained window." },
+    { "t": "Diffuser", "d": "Something see-through that spreads light and softens shadows, like a lampshade or a cloud over the sun." },
+    { "t": "Negative fill", "d": "Using something black to deepen shadows. Like closing the curtains on one side of a room." },
+    { "t": "Rim light", "d": "Light from behind that outlines the subject, like the glow around a cloud hiding the sun." },
+    { "t": "Falloff", "d": "How quickly light fades with distance, like the warmth of a campfire as you step back." },
+    { "t": "Low key", "d": "A photo made mostly of dark tones, like a mystery film." },
+    { "t": "High key", "d": "A photo made mostly of bright tones, like a yogurt commercial." },
+    { "t": "Dodge and burn", "d": "Brightening some areas and darkening others by hand to guide the eye." }
+  ],
+  "quiz": [
+    { "id": "sun", "q": "The sun is enormous. So why does it make such hard shadows?", "right": "It is so far away that it acts like a tiny light", "wrong": ["It is too bright to be soft", "Its light is too warm"], "why": "What counts is how big the light looks from where your subject is. Clouds spread the sun across the whole sky, which is why they soften it." },
+    { "id": "soften", "q": "Your lamp gives harsh shadows and you own nothing to soften it. What works?", "right": "Point it at a white wall and use the bounce", "wrong": ["Move it farther from the subject", "Lower the ISO"], "why": "The wall becomes the light, and it is big. Moving the lamp away makes it look smaller, so the shadows get harder." },
+    { "id": "black", "q": "A white mug on a white table looks shapeless. What do you try?", "right": "Black card just out of frame on one side", "wrong": ["White card on both sides", "A second lamp from the front"], "why": "Black takes light away, so an edge darkens and the shape appears. More white would flatten it further." },
+    { "id": "falloff", "q": "You want the background to go dark without touching it. What do you do?", "right": "Move the lamp closer to the subject and expose for the subject", "wrong": ["Move the lamp back toward the camera", "Add white cards around the subject"], "why": "Light fades fast. Double the distance gives a quarter of the light, so a close lamp leaves the background far behind." },
+    { "id": "manual", "q": "Why does this project use M on the mode dial?", "right": "So the brightness stays put when you move the light", "wrong": ["Because the flash needs it", "Because it gives sharper photos"], "why": "In automatic modes the camera cancels out your changes. In M, what you see is what the light did." },
+    { "id": "noon", "q": "A friend stands with their back to the midday sun and their face is dark. Which fix came from this project?", "right": "Pop-up flash with tissue, power turned down", "wrong": ["Pop-up flash at full power, up close", "Negative fill with a black T-shirt"], "why": "A little softened flash lifts the shadow without looking like flash. Black fabric would make the face darker." },
+    { "id": "mix", "q": "One side of your subject is blue and the other is orange. What happened?", "right": "Window light and a warm bulb were mixed", "wrong": ["The lens needs correcting", "The ISO was too high"], "why": "Daylight is blue compared with a household bulb. White balance can only fix one of them, so use a single source unless you want the mix." },
+    { "id": "add", "q": "Your one-light photo feels nearly right. What is the working order the guide suggests?", "right": "Look first, then add one card only if it is needed", "wrong": ["Add a second light, then a third", "Turn the room lights back on"], "why": "Every light adds shadows and confusion. Professionals often take lights away." }
+  ]
+}
