@@ -17,10 +17,15 @@ const Store = {
   },
   clean(d) {
     const obj = v => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
+    const g = obj(d.gear), own = obj(g.own), share = obj(g.share), ids = v => (Array.isArray(v) ? [...new Set(v.map(String))] : []), items = v => (Array.isArray(v) ? v.filter(x => x && typeof x.id === 'string' && typeof x.name === 'string') : []);
     const text = v => (typeof v === 'string' ? v : ''), p = obj(d.portfolio); // saves from before the portfolio have none
     return {
       lessons: obj(d.lessons), cards: obj(d.cards), habits: obj(d.habits),
       portfolio: { order: Array.isArray(p.order) ? [...new Set(p.order.map(String))] : [], out: obj(p.out), captions: obj(p.captions), title: text(p.title), line: text(p.line) },
+      gear: {
+        cams: ids(g.cams), lenses: ids(g.lenses), phones: ids(g.phones), main: text(g.main),
+        own: { cams: items(own.cams), lenses: items(own.lenses), phones: items(own.phones) }, share: { id: text(share.id), sent: text(share.sent) },
+      },
     };
   },
   save() {

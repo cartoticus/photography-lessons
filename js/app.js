@@ -53,6 +53,7 @@ function viewPath() {
   ${next ? `<p>${p.started ? 'Pick up where you left off' : 'Your next project'}: <b>${esc(next.title)}</b>. ${esc(next.tagline)}</p>
   <a class="btn" href="#/lesson/${next.id}/${go}">${p.started ? `Continue: ${p.next.name.toLowerCase()}` : 'Start the project'}</a>`
   : `<p>Every project so far is finished. New ones appear here as they are written.</p><a class="btn" href="#/notebook">Open your notebook</a>`}
+  ${Gear.chosen() ? '' : '<a class="btn quiet" href="#/gear">Choose my gear</a>'}
   ${due ? `<a class="btn quiet" href="#/practice">Practice ${due} question${due > 1 ? 's' : ''}</a>` : ''}</div>
   ${Viewfinder.html()}
 </div></section>
@@ -108,6 +109,7 @@ async function viewLesson(id, tab = 'mission', part) {
   strip.scrollLeft = cur.offsetLeft - strip.clientWidth / 2 + cur.offsetWidth / 2;
   drawSteps(l);
   enhance(l, tab);
+  fitLesson(l, tab);
   ({ edit: extraEdit, review: extraReview, quiz: extraQuiz, business: extraBusiness }[tab])?.(l);
   if (tab === 'review' && part === 'portfolio') $('#portfolio').scrollIntoView();
 }
@@ -301,7 +303,7 @@ function ask(box, cards, onAnswer, onEnd) {
   let i = 0, right = 0;
   const show = () => {
     const { q, l } = cards[i], opts = shuffle([q.right, ...q.wrong]);
-    box.innerHTML = `<div class="ask"><p class="count">Question ${i + 1} of ${cards.length}</p><h2 tabindex="-1">${esc(q.q)}</h2><div class="opts">${opts.map((o, n) => `<button type="button" id="o${n}">${esc(o)}</button>`).join('')}</div><div class="why" aria-live="polite"></div></div>`;
+    box.innerHTML = `<div class="ask"><p class="count">Question ${i + 1} of ${cards.length}</p><h2 tabindex="-1">${esc(say(q.q))}</h2><div class="opts">${opts.map((o, n) => `<button type="button" id="o${n}">${esc(say(o))}</button>`).join('')}</div><div class="why" aria-live="polite"></div></div>`;
     $('h2', box).focus({ preventScroll: true });
     $$('.opts button', box).forEach((b, n) => {
       b.onclick = () => {
@@ -310,7 +312,7 @@ function ask(box, cards, onAnswer, onEnd) {
         onAnswer(`${l.id}/${q.id}`, ok);
         $$('.opts button', box).forEach((x, m) => { x.disabled = true; if (opts[m] === q.right) x.classList.add('right'); });
         if (!ok) b.classList.add('wrong');
-        $('.why', box).innerHTML = `<p><b>${ok ? 'Yes.' : 'Not quite.'}</b> ${esc(q.why)}</p><button type="button" class="btn" id="on">${i + 1 < cards.length ? 'Next question' : 'See how you did'}</button>`;
+        $('.why', box).innerHTML = `<p><b>${ok ? 'Yes.' : 'Not quite.'}</b> ${esc(say(q.why))}</p><button type="button" class="btn" id="on">${i + 1 < cards.length ? 'Next question' : 'See how you did'}</button>`;
         $('#on').onclick = () => { if (++i < cards.length) show(); else onEnd(right, cards.length); };
         $('#on').focus({ preventScroll: true });
         $('.why', box).scrollIntoView({ block: 'nearest' });
@@ -462,7 +464,7 @@ async function route() {
   // Moving between parts of a lesson keeps the tabs in view instead of jumping back to the top.
   const head = view === 'lesson' && $('.lesson-head');
   const y = head ? head.offsetTop + head.offsetHeight - (getComputedStyle($('.top')).position === 'sticky' ? $('.top').offsetHeight : 0) : 0;
-  const views = { '': viewPath, lesson: () => viewLesson(a, b, c), practice: viewPractice, notebook: () => viewNotebook(a), portfolio: viewPortfolio, glossary: viewGlossary };
+  const views = { '': viewPath, lesson: () => viewLesson(a, b, c), practice: viewPractice, notebook: () => viewNotebook(a), portfolio: viewPortfolio, gear: viewGear, glossary: viewGlossary };
   await (Object.hasOwn(views, view) ? views[view] : viewMissing)();
   document.title = [$('h1')?.textContent, 'Photography lessons'].filter(Boolean).join(' | ');
   if (view === 'notebook' && a || c) return;
@@ -470,6 +472,7 @@ async function route() {
   first = false;
 }
 Store.load();
+if (GEAR_SHEET) $('#privacy').textContent = 'Your progress, notes and photos stay in this browser. Your gear list is sent only if you choose to share it.';
 badge();
 addEventListener('hashchange', route);
 addEventListener('storage', e => { if (e.key === KEY) { Store.load(); badge(); } }); // another tab saved
