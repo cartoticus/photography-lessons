@@ -1428,5 +1428,460 @@ const LESSONS = [
     "why": "The guide says to stay above 1/125 for people. More ISO lets the camera pick a faster shutter, while a higher f-number would slow it further."
    }
   ]
+ },
+ {
+  "id": "l4-p10",
+  "shots": 12,
+  "level": 4,
+  "number": 10,
+  "title": "Face Time",
+  "tagline": "Make someone say \"wow, is that really me?\" The camera is the easy part. The conversation is the magic.",
+  "time": "About 2.5 hours",
+  "pdf": "guides/L4-P10_Face-Time_Guide.pdf",
+  "keep": 5,
+  "editTask": "I have retouched my Top 5 lightly and honestly",
+  "skills": [
+   {
+    "id": "patterns",
+    "name": "Flattering light patterns",
+    "redo": "Shots 1 to 4"
+   },
+   {
+    "id": "directing",
+    "name": "Directing people",
+    "redo": "Shots 6, 7 and 12"
+   },
+   {
+    "id": "distance",
+    "name": "Distance and lens for faces",
+    "redo": "Shot 5"
+   },
+   {
+    "id": "world",
+    "name": "Showing someone's world",
+    "redo": "Shots 8 to 10"
+   },
+   {
+    "id": "retouch",
+    "name": "Natural retouching",
+    "redo": "the blemish and skin steps on one portrait"
+   }
+  ],
+  "niches": [
+   "Portraits",
+   "Weddings",
+   "Pets and family",
+   "Brand",
+   "Automotive"
+  ],
+  "habit": "Get a signed release before showing a portrait in ads or on a business page.",
+  "terms": [
+   {
+    "t": "Catchlight",
+    "d": "The sparkle of light reflected in the eyes. Without it, eyes look lifeless."
+   },
+   {
+    "t": "Open shade",
+    "d": "Shade with open sky in front of it, like a porch. Like sitting under a big umbrella on a bright day."
+   },
+   {
+    "t": "Headshot",
+    "d": "A tight portrait used for work and profiles. A handshake in photo form."
+   },
+   {
+    "t": "Environmental portrait",
+    "d": "A person shown with the place or thing that defines them, like a chef in the kitchen."
+   },
+   {
+    "t": "Model release",
+    "d": "A signed OK to use someone's picture for advertising or promotion. A permission slip."
+   },
+   {
+    "t": "Loop light",
+    "d": "A portrait light pattern with a small nose shadow. It suits nearly everyone."
+   },
+   {
+    "t": "Rembrandt light",
+    "d": "A portrait light pattern with a small triangle of light on the far cheek."
+   },
+   {
+    "t": "Split light",
+    "d": "A portrait light pattern with one half of the face bright and the other dark."
+   }
+  ],
+  "quiz": [
+   {
+    "id": "nose",
+    "q": "In a tight headshot, your friend's nose looks too big. What do you change?",
+    "right": "Step back and zoom in",
+    "wrong": [
+     "Step closer and zoom out to 18mm",
+     "Lower the f-number"
+    ],
+    "why": "Up close, whatever is nearest looks oversized, and on a face that is the nose. A few steps back evens it out."
+   },
+   {
+    "id": "turn",
+    "q": "You are by a window and want to go from loop light to Rembrandt light. What moves?",
+    "right": "The person turns a little farther from the window",
+    "wrong": [
+     "The person turns to face the window",
+     "You raise the ISO"
+    ],
+    "why": "Turn the person, not the window. As they turn away you pass through loop, Rembrandt and split."
+   },
+   {
+    "id": "dead",
+    "q": "The portrait is sharp and well lit, but the eyes look lifeless. What is missing?",
+    "right": "Catchlights",
+    "wrong": [
+     "A lower ISO",
+     "More contrast"
+    ],
+    "why": "A sparkle of reflected light brings eyes alive. Have them tilt or turn toward the window until you see it."
+   },
+   {
+    "id": "say",
+    "q": "Which direction is most likely to get a natural expression?",
+    "right": "\"Walk toward me and tell me about your first job\"",
+    "wrong": [
+     "\"Just act natural\"",
+     "\"Smile!\""
+    ],
+    "why": "Give people something to do and the expression follows. Telling them to act natural makes them think about their face."
+   },
+   {
+    "id": "crop",
+    "q": "You are framing a half-length portrait. Where should the edge cut the arm?",
+    "right": "Between the elbow and the shoulder or wrist",
+    "wrong": [
+     "Right at the elbow",
+     "Right at the wrist"
+    ],
+    "why": "Cropping at a joint looks as if something is missing. Between joints looks deliberate."
+   },
+   {
+    "id": "mole",
+    "q": "Your subject has a mole and a fresh pimple. What does the 10-year test say?",
+    "right": "Remove the pimple, keep the mole",
+    "wrong": [
+     "Remove both",
+     "Remove the mole, keep the pimple"
+    ],
+    "why": "Take out what will be gone in two weeks and keep what will be there in ten years, unless they ask."
+   },
+   {
+    "id": "group",
+    "q": "You add a second person and one of them is soft. What setting helps?",
+    "right": "f/8 instead of the lowest f-number",
+    "wrong": [
+     "f/3.5 instead of f/8",
+     "A lower ISO"
+    ],
+    "why": "Two faces are rarely the same distance away. A higher f-number makes the sharp slice thicker."
+   },
+   {
+    "id": "release",
+    "q": "You want to use a friend's portrait in an ad for your business. What do you need?",
+    "right": "Their written permission",
+    "wrong": [
+     "Nothing, because you took the photo",
+     "A credit line with their name"
+    ],
+    "why": "Using a face to promote something calls for a signed release. A parent or guardian signs for anyone under 18."
+   }
+  ]
+ },
+ {
+  "id": "l4-p11",
+  "shots": 12,
+  "level": 4,
+  "number": 11,
+  "title": "Out in the Wild",
+  "tagline": "Cover a car meet, market or street fair like a pro, and come home with the whole story.",
+  "time": "About 4 hours",
+  "pdf": "guides/L4-P11_Out-in-the-Wild_Guide.pdf",
+  "keep": 12,
+  "editTask": "I have culled twice, edited my final twelve and added captions",
+  "skills": [
+   {
+    "id": "anticipate",
+    "name": "Anticipating the moment",
+    "redo": "Shots 7 and 9"
+   },
+   {
+    "id": "stage",
+    "name": "Finding a stage and waiting",
+    "redo": "Shots 4 to 6"
+   },
+   {
+    "id": "coverage",
+    "name": "Covering a whole event",
+    "redo": "the coverage grid at another event"
+   },
+   {
+    "id": "welcome",
+    "name": "Approaching people",
+    "redo": "Shot 8"
+   }
+  ],
+  "niches": [
+   "Events",
+   "Weddings",
+   "Automotive",
+   "Sports",
+   "Nonprofits"
+  ],
+  "habit": "Follow up within 48 hours: five best photos and a friendly note.",
+  "terms": [
+   {
+    "t": "Zone focusing",
+    "d": "Setting focus and f-number in advance so everything in a certain range is sharp. Leaving a wide net in the water."
+   },
+   {
+    "t": "Fishing",
+    "d": "Choosing a good background and waiting for a person to walk into it."
+   },
+   {
+    "t": "Layers",
+    "d": "Several points of interest at different depths, like a busy stage play."
+   },
+   {
+    "t": "Editorial use",
+    "d": "Photos that inform, such as news or a magazine article."
+   },
+   {
+    "t": "Commercial use",
+    "d": "Photos that promote or sell something, such as a billboard."
+   }
+  ],
+  "quiz": [
+   {
+    "id": "sign",
+    "q": "Two friends are leaning in toward each other, grinning. When do you start shooting?",
+    "right": "Now, before the laugh",
+    "wrong": [
+     "Once they are laughing",
+     "After you have checked the last photo"
+    ],
+    "why": "Leaning in is the sign that a laugh is coming. Shoot on the sign and you'll catch the peak."
+   },
+   {
+    "id": "stage",
+    "q": "You find a beautiful patch of light on an empty sidewalk. What does a street photographer do?",
+    "right": "Frame it and give it ten minutes",
+    "wrong": [
+     "Move on, since nobody is there",
+     "Follow people until one looks interesting"
+    ],
+    "why": "Good street photographers don't chase. They pick the stage and let life walk in."
+   },
+   {
+    "id": "gap",
+    "q": "Back home, your 200 event photos are all medium shots of cars. What did you skip?",
+    "right": "The wide and detail columns of the coverage grid",
+    "wrong": [
+     "The second memory card",
+     "The black and white edits"
+    ],
+    "why": "An event needs wide, medium and detail, for the place, the people, the star and the action."
+   },
+   {
+    "id": "backs",
+    "q": "Your crowd photos are full of people's backs. Where should you stand?",
+    "right": "Beside the attraction, looking back at the crowd",
+    "wrong": [
+     "Farther behind the audience",
+     "In the same spot, zoomed in"
+    ],
+    "why": "Go where the faces are looking. That usually means next to whatever they came to see."
+   },
+   {
+    "id": "no",
+    "q": "Someone notices your camera and shakes their head. What do you do?",
+    "right": "Smile, lower the camera, and delete the photo if they ask",
+    "wrong": [
+     "Keep shooting, since it is a public place",
+     "Switch to the long lens and carry on"
+    ],
+    "why": "Being allowed to do something doesn't make it kind. Friendly photographers are welcome back."
+   },
+   {
+    "id": "ad",
+    "q": "A drinks company wants your candid of a woman laughing for its billboard. What kind of use is that?",
+    "right": "Commercial, so you need her release",
+    "wrong": [
+     "Editorial, so you can simply sell it",
+     "Personal, so nothing is needed"
+    ],
+    "why": "A billboard promotes something. Editorial use informs, such as a news story about the event."
+   },
+   {
+    "id": "zone",
+    "q": "You set 18mm, f/8 and manual focus at about 8 feet. What do you gain?",
+    "right": "You can shoot at once without waiting for focus",
+    "wrong": [
+     "The background melts away",
+     "You can use a slower shutter for walkers"
+    ],
+    "why": "Zone focusing makes a deep range sharp in advance, which is ideal for quick moments nearby."
+   },
+   {
+    "id": "remove",
+    "q": "A stranger's arm pokes into your best event photo. What is the honest fix?",
+    "right": "Crop tighter",
+    "wrong": [
+     "Erase the person with the Remove tool",
+     "Add someone else in front"
+    ],
+    "why": "People trust event photos to show what happened. Light and crop are fair, but adding or removing people isn't."
+   }
+  ]
+ },
+ {
+  "id": "l4-p12",
+  "shots": 12,
+  "level": 4,
+  "number": 12,
+  "title": "Pick Your Lane",
+  "tagline": "Taste four genres in one project, then build the portfolio that shows the world who you are.",
+  "time": "Three mini-shoots and about 2 hours of editing",
+  "pdf": "guides/L4-P12_Pick-Your-Lane_Guide.pdf",
+  "keep": 12,
+  "editTask": "I have cut my portfolio to 12 to 15 photos and put them in order",
+  "skills": [
+   {
+    "id": "night",
+    "name": "Landscapes after dark",
+    "redo": "Shots 1 to 3"
+   },
+   {
+    "id": "food",
+    "name": "Food",
+    "redo": "Shots 4 to 6"
+   },
+   {
+    "id": "close",
+    "name": "Close-ups and texture",
+    "redo": "Shots 7 to 9"
+   },
+   {
+    "id": "interior",
+    "name": "Interiors with straight walls",
+    "redo": "Shots 10 to 12"
+   },
+   {
+    "id": "choose",
+    "name": "Choosing a portfolio",
+    "redo": "the sleep-on-it cut"
+   }
+  ],
+  "niches": [
+   "Landscape and prints",
+   "Food and restaurant",
+   "Real estate",
+   "Fine art"
+  ],
+  "habit": "Refresh your portfolio every three months: add your two best, remove your two weakest.",
+  "terms": [
+   {
+    "t": "Portfolio",
+    "d": "A small, carefully chosen set of your best work. A tasting menu, not the whole pantry."
+   },
+   {
+    "t": "Niche",
+    "d": "The type of photography you become known for, like a bakery famous for one cake."
+   },
+   {
+    "t": "Verticals",
+    "d": "The upright lines of walls and doors. They should stand like books on a shelf."
+   },
+   {
+    "t": "Hero ingredient",
+    "d": "The part of a dish you want people to crave. The melting cheese, not the plate."
+   }
+  ],
+  "quiz": [
+   {
+    "id": "lean",
+    "q": "The walls in your kitchen photo lean inward. What went wrong?",
+    "right": "The camera was tilted up or down",
+    "wrong": [
+     "The camera was too far away",
+     "The f-number was too high"
+    ],
+    "why": "Keep the camera level and walls stay upright. If you need more ceiling, raise the whole camera instead of tilting it."
+   },
+   {
+    "id": "stars",
+    "q": "At 18mm your stars came out as short lines. What do you change?",
+    "right": "Use a shorter shutter, about 15 seconds or less",
+    "wrong": [
+     "Use a longer shutter, about 60 seconds",
+     "Hold the camera in your hands"
+    ],
+    "why": "The Earth turns while the shutter is open. At 18mm, about 15 seconds is the limit before points stretch."
+   },
+   {
+    "id": "burger",
+    "q": "What is the best angle for a tall, layered burger?",
+    "right": "Straight on",
+    "wrong": [
+     "Straight down",
+     "From behind and above"
+    ],
+    "why": "The layers are the point, and you only see them from the side. Save straight down for pizza and table spreads."
+   },
+   {
+    "id": "front",
+    "q": "Your dish looks flat and dull by the window. Where should the light come from?",
+    "right": "Behind or beside the plate",
+    "wrong": [
+     "Behind the camera",
+     "The pop-up flash"
+    ],
+    "why": "Side and back light show texture, shine and steam. Front light hides them."
+   },
+   {
+    "id": "rock",
+    "q": "In a close-up at the lens's nearest focus, how do you fine-tune sharpness?",
+    "right": "Rock gently forward and back",
+    "wrong": [
+     "Zoom out to 18mm",
+     "Use the lowest f-number"
+    ],
+    "why": "At that distance the sharp slice is very thin, so tiny movements of the camera work better than the focus ring."
+   },
+   {
+    "id": "excuse",
+    "q": "One portfolio photo needs an explanation: \"It was raining, but...\" Keep it?",
+    "right": "No, cut it",
+    "wrong": [
+     "Yes, with a caption that explains",
+     "Yes, but hide it in the middle"
+    ],
+    "why": "A portfolio is only as strong as its weakest photo. Viewers won't hear the story behind it."
+   },
+   {
+    "id": "last",
+    "q": "Your best photo goes first. Where does the second best go?",
+    "right": "Last",
+    "wrong": [
+     "Second",
+     "In the middle"
+    ],
+    "why": "People remember the first and last things they see, so finish strongly."
+   },
+   {
+    "id": "baby",
+    "q": "You have one lovely newborn photo, but you never want to shoot newborns. Does it go in?",
+    "right": "No, portfolios attract more of what they show",
+    "wrong": [
+     "Yes, a good photo always belongs",
+     "Yes, variety gets you more work"
+    ],
+    "why": "Show the work you want to be hired for. A clear theme is easier to remember and recommend."
+   }
+  ]
  }
 ];

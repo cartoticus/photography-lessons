@@ -1,0 +1,34 @@
+{
+  "level": 4, "number": 12,
+  "title": "Pick Your Lane",
+  "tagline": "Taste four genres in one project, then build the portfolio that shows the world who you are.",
+  "time": "Three mini-shoots and about 2 hours of editing",
+  "pdf": "guides/L4-P12_Pick-Your-Lane_Guide.pdf",
+  "keep": 12,
+  "editTask": "I have cut my portfolio to 12 to 15 photos and put them in order",
+  "skills": [
+    { "id": "night", "name": "Landscapes after dark", "redo": "Shots 1 to 3" },
+    { "id": "food", "name": "Food", "redo": "Shots 4 to 6" },
+    { "id": "close", "name": "Close-ups and texture", "redo": "Shots 7 to 9" },
+    { "id": "interior", "name": "Interiors with straight walls", "redo": "Shots 10 to 12" },
+    { "id": "choose", "name": "Choosing a portfolio", "redo": "the sleep-on-it cut" }
+  ],
+  "niches": ["Landscape and prints", "Food and restaurant", "Real estate", "Fine art"],
+  "habit": "Refresh your portfolio every three months: add your two best, remove your two weakest.",
+  "terms": [
+    { "t": "Portfolio", "d": "A small, carefully chosen set of your best work. A tasting menu, not the whole pantry." },
+    { "t": "Niche", "d": "The type of photography you become known for, like a bakery famous for one cake." },
+    { "t": "Verticals", "d": "The upright lines of walls and doors. They should stand like books on a shelf." },
+    { "t": "Hero ingredient", "d": "The part of a dish you want people to crave. The melting cheese, not the plate." }
+  ],
+  "quiz": [
+    { "id": "lean", "q": "The walls in your kitchen photo lean inward. What went wrong?", "right": "The camera was tilted up or down", "wrong": ["The camera was too far away", "The f-number was too high"], "why": "Keep the camera level and walls stay upright. If you need more ceiling, raise the whole camera instead of tilting it." },
+    { "id": "stars", "q": "At 18mm your stars came out as short lines. What do you change?", "right": "Use a shorter shutter, about 15 seconds or less", "wrong": ["Use a longer shutter, about 60 seconds", "Hold the camera in your hands"], "why": "The Earth turns while the shutter is open. At 18mm, about 15 seconds is the limit before points stretch." },
+    { "id": "burger", "q": "What is the best angle for a tall, layered burger?", "right": "Straight on", "wrong": ["Straight down", "From behind and above"], "why": "The layers are the point, and you only see them from the side. Save straight down for pizza and table spreads." },
+    { "id": "front", "q": "Your dish looks flat and dull by the window. Where should the light come from?", "right": "Behind or beside the plate", "wrong": ["Behind the camera", "The pop-up flash"], "why": "Side and back light show texture, shine and steam. Front light hides them." },
+    { "id": "rock", "q": "In a close-up at the lens's nearest focus, how do you fine-tune sharpness?", "right": "Rock gently forward and back", "wrong": ["Zoom out to 18mm", "Use the lowest f-number"], "why": "At that distance the sharp slice is very thin, so tiny movements of the camera work better than the focus ring." },
+    { "id": "excuse", "q": "One portfolio photo needs an explanation: \"It was raining, but...\" Keep it?", "right": "No, cut it", "wrong": ["Yes, with a caption that explains", "Yes, but hide it in the middle"], "why": "A portfolio is only as strong as its weakest photo. Viewers won't hear the story behind it." },
+    { "id": "last", "q": "Your best photo goes first. Where does the second best go?", "right": "Last", "wrong": ["Second", "In the middle"], "why": "People remember the first and last things they see, so finish strongly." },
+    { "id": "baby", "q": "You have one lovely newborn photo, but you never want to shoot newborns. Does it go in?", "right": "No, portfolios attract more of what they show", "wrong": ["Yes, a good photo always belongs", "Yes, variety gets you more work"], "why": "Show the work you want to be hired for. A clear theme is easier to remember and recommend." }
+  ]
+}

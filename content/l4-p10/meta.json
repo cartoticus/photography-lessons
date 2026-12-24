@@ -1,0 +1,38 @@
+{
+  "level": 4, "number": 10,
+  "title": "Face Time",
+  "tagline": "Make someone say \"wow, is that really me?\" The camera is the easy part. The conversation is the magic.",
+  "time": "About 2.5 hours",
+  "pdf": "guides/L4-P10_Face-Time_Guide.pdf",
+  "keep": 5,
+  "editTask": "I have retouched my Top 5 lightly and honestly",
+  "skills": [
+    { "id": "patterns", "name": "Flattering light patterns", "redo": "Shots 1 to 4" },
+    { "id": "directing", "name": "Directing people", "redo": "Shots 6, 7 and 12" },
+    { "id": "distance", "name": "Distance and lens for faces", "redo": "Shot 5" },
+    { "id": "world", "name": "Showing someone's world", "redo": "Shots 8 to 10" },
+    { "id": "retouch", "name": "Natural retouching", "redo": "the blemish and skin steps on one portrait" }
+  ],
+  "niches": ["Portraits", "Weddings", "Pets and family", "Brand", "Automotive"],
+  "habit": "Get a signed release before showing a portrait in ads or on a business page.",
+  "terms": [
+    { "t": "Catchlight", "d": "The sparkle of light reflected in the eyes. Without it, eyes look lifeless." },
+    { "t": "Open shade", "d": "Shade with open sky in front of it, like a porch. Like sitting under a big umbrella on a bright day." },
+    { "t": "Headshot", "d": "A tight portrait used for work and profiles. A handshake in photo form." },
+    { "t": "Environmental portrait", "d": "A person shown with the place or thing that defines them, like a chef in the kitchen." },
+    { "t": "Model release", "d": "A signed OK to use someone's picture for advertising or promotion. A permission slip." },
+    { "t": "Loop light", "d": "A portrait light pattern with a small nose shadow. It suits nearly everyone." },
+    { "t": "Rembrandt light", "d": "A portrait light pattern with a small triangle of light on the far cheek." },
+    { "t": "Split light", "d": "A portrait light pattern with one half of the face bright and the other dark." }
+  ],
+  "quiz": [
+    { "id": "nose", "q": "In a tight headshot, your friend's nose looks too big. What do you change?", "right": "Step back and zoom in", "wrong": ["Step closer and zoom out to 18mm", "Lower the f-number"], "why": "Up close, whatever is nearest looks oversized, and on a face that is the nose. A few steps back evens it out." },
+    { "id": "turn", "q": "You are by a window and want to go from loop light to Rembrandt light. What moves?", "right": "The person turns a little farther from the window", "wrong": ["The person turns to face the window", "You raise the ISO"], "why": "Turn the person, not the window. As they turn away you pass through loop, Rembrandt and split." },
+    { "id": "dead", "q": "The portrait is sharp and well lit, but the eyes look lifeless. What is missing?", "right": "Catchlights", "wrong": ["A lower ISO", "More contrast"], "why": "A sparkle of reflected light brings eyes alive. Have them tilt or turn toward the window until you see it." },
+    { "id": "say", "q": "Which direction is most likely to get a natural expression?", "right": "\"Walk toward me and tell me about your first job\"", "wrong": ["\"Just act natural\"", "\"Smile!\""], "why": "Give people something to do and the expression follows. Telling them to act natural makes them think about their face." },
+    { "id": "crop", "q": "You are framing a half-length portrait. Where should the edge cut the arm?", "right": "Between the elbow and the shoulder or wrist", "wrong": ["Right at the elbow", "Right at the wrist"], "why": "Cropping at a joint looks as if something is missing. Between joints looks deliberate." },
+    { "id": "mole", "q": "Your subject has a mole and a fresh pimple. What does the 10-year test say?", "right": "Remove the pimple, keep the mole", "wrong": ["Remove both", "Remove the mole, keep the pimple"], "why": "Take out what will be gone in two weeks and keep what will be there in ten years, unless they ask." },
+    { "id": "group", "q": "You add a second person and one of them is soft. What setting helps?", "right": "f/8 instead of the lowest f-number", "wrong": ["f/3.5 instead of f/8", "A lower ISO"], "why": "Two faces are rarely the same distance away. A higher f-number makes the sharp slice thicker." },
+    { "id": "release", "q": "You want to use a friend's portrait in an ad for your business. What do you need?", "right": "Their written permission", "wrong": ["Nothing, because you took the photo", "A credit line with their name"], "why": "Using a face to promote something calls for a signed release. A parent or guardian signs for anyone under 18." }
+  ]
+}

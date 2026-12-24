@@ -56,6 +56,7 @@ main:focus,h2:focus{outline:0}:focus-visible{outline:3px solid var(--red);outlin
 .guide span[style*=monospace]{font:15px ui-monospace,Menlo,Consolas,monospace!important;overflow-wrap:anywhere}
 .guide table{width:100%;border-collapse:collapse;margin:12px 0;font-size:16px}.guide th,.guide td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--line)}.guide .heads th{border-bottom:2px solid var(--ink)}
 .draw{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0;overflow-x:auto;text-align:center}.draw>svg{overflow:visible;display:block;margin:auto;max-width:100%;height:auto}.draw .wide{width:100%;max-width:820px;min-width:var(--w)}
+.score select{font:16px Archivo,Arial,sans-serif;min-height:44px;min-width:64px;padding:0 8px;border:1.5px solid var(--soft);border-radius:8px;background:var(--bg);color:var(--ink)}.lane{font-size:19px;font-weight:650}
 .swipe{display:none}
 .check{list-style:none;margin:8px 0;padding:0}.check label{display:flex;gap:12px;padding:9px 0;cursor:pointer}
 input[type=checkbox]{flex:none;width:23px;height:23px;margin:1px 0 0;accent-color:var(--ok)}.check .done{color:var(--soft)}
@@ -91,6 +92,7 @@ footer{background:var(--panel);font-size:15.5px}footer .wrap{display:flex;flex-w
 .top{position:static}.top .brand{width:100%;padding-bottom:0}.top nav{width:100%;margin-inline:-8px;justify-content:space-between}.top nav a{padding:12px 8px}.tabs{top:0}html{scroll-padding-top:60px}
 #steps{grid-template-columns:repeat(2,minmax(0,1fr))}.top3{grid-template-columns:minmax(0,1fr)}
 .shot{grid-template-columns:50px minmax(0,1fr)}.shot .set{grid-column:2}
+.guide .score.stack td{display:flex;justify-content:space-between;align-items:center;gap:12px}.guide .score.stack td::before{font-size:16px}.guide .score.stack td:first-child::before{content:none}.guide .score.stack td:first-child{font-size:19px}
 .swipe{display:block;font-size:14px;color:var(--soft);margin:-4px 0 14px}
 .stack .heads{display:none}.stack tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}.guide .stack td{display:block;border:0;padding:4px 0}.stack td::before{content:attr(data-l);display:block;font-size:14px;color:var(--soft)}}
 @media(prefers-reduced-motion:reduce){#toast{transition:none}}

@@ -23,7 +23,7 @@ In `meta.json`, `keep` is how many favorite photos the Review step asks for, and
 3. Run `npm install` once, then `npm run build`. It checks the lesson and writes the files in `data/`.
 4. Commit everything, including `data/`.
 
-The guide needs a `.page` element per page, a `.secnum` label reading "SECTION 1" to "SECTION 7" at the start of each section, a `.shot` per shot, and `ul.check` for checklists. Keep each quiz question's `id` the same when you reword it, or its practice history is lost.
+The guide needs a `.page` element per page, a `.secnum` label reading "SECTION 1" to "SECTION 7" at the start of each section, a `.shot` per shot, and `ul.check` for checklists. A table whose first heading starts with "Score" and whose last row starts with "Total" becomes a scorecard that adds itself up. Keep each quiz question's `id` the same when you reword it, or its practice history is lost.
 
 To preview, run `npx http-server` in this folder.
 

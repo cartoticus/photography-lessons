@@ -143,7 +143,8 @@ function enhance(l, tab) {
     n.replaceWith(label);
     track(`shoot:${i}`, box, shot);
   });
-  $$('table', body).forEach(t => {
+  $$('table', body).filter(isScorecard).forEach(t => scorecard(l, t));
+  $$('table:not(.score)', body).forEach(t => {
     const heads = [...t.rows[0].cells];
     if (heads.every(c => c.tagName === 'TH')) {
       t.rows[0].classList.add('heads');
@@ -165,6 +166,33 @@ function enhance(l, tab) {
       fig.insertAdjacentHTML('afterend', '<p class="swipe">Swipe the drawing sideways to see all of it.</p>');
     }
   });
+}
+
+// A printed table with blank boxes and a Total row becomes a scorecard that adds itself up.
+// It is turned on its side, one row per choice, so that it also fits a phone.
+function isScorecard(t) {
+  return /^score/i.test(t.rows[0].cells[0].textContent.trim()) && /^total/i.test(t.rows[t.rows.length - 1].cells[0].textContent.trim());
+}
+function scorecard(l, t) {
+  const s = Store.lesson(l.id), scores = (s.scores ??= {}), rows = [...t.rows];
+  const choices = [...rows[0].cells].slice(1).map(c => c.textContent.trim()), asks = rows.slice(1, -1).map(r => r.cells[0].textContent.trim());
+  const box = document.createElement('div');
+  box.innerHTML = `<p>Score each one from 1 (not at all) to 5 (completely).</p><table class="score stack"><tr class="heads"><th>Lane</th>${asks.map(a => `<th>${esc(a)}</th>`).join('')}<th>Total</th></tr>${choices.map((c, i) => `<tr><td data-l="Lane"><b>${esc(c)}</b></td>${asks.map((a, j) => `<td data-l="${esc(a)}"><select id="sc-${i}-${j}" aria-label="${esc(`${c}: ${a}`)}"><option value="">-</option>${[1, 2, 3, 4, 5].map(n => `<option${scores[`${c}|${a}`] === n ? ' selected' : ''}>${n}</option>`).join('')}</select></td>`).join('')}<td data-l="Total"><b data-total="${i}"></b></td></tr>`).join('')}</table><p class="lane" role="status"></p>`;
+  t.replaceWith(box);
+  const draw = () => {
+    const totals = choices.map(c => ({ c, n: asks.reduce((sum, a) => sum + (scores[`${c}|${a}`] || 0), 0), full: asks.every(a => scores[`${c}|${a}`]) }));
+    totals.forEach((x, i) => { $(`[data-total="${i}"]`, box).textContent = x.n || '-'; });
+    const done = totals.filter(x => x.full).sort((a, b) => b.n - a.n), top = done.filter(x => x.n === done[0].n);
+    $('.lane', box).textContent = done.length < 2 ? 'Fill in at least two lanes to see which one leads.'
+      : top.length > 1 ? `It is a tie between ${top.map(x => x.c).join(' and ')}, on ${top[0].n} points.`
+      : `${done[0].c} leads with ${done[0].n} points. ${done[1].c} is next with ${done[1].n}.`;
+  };
+  $$('select', box).forEach(sel => { sel.onchange = () => {
+    const [, i, j] = sel.id.split('-'), key = `${choices[i]}|${asks[j]}`;
+    if (sel.value) scores[key] = +sel.value; else delete scores[key];
+    save(); draw();
+  }; });
+  draw();
 }
 function nearHeading(el) {
   for (let n = el; n && n.id !== 'body'; n = n.parentElement)

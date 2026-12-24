@@ -1,0 +1,34 @@
+{
+  "level": 4, "number": 11,
+  "title": "Out in the Wild",
+  "tagline": "Cover a car meet, market or street fair like a pro, and come home with the whole story.",
+  "time": "About 4 hours",
+  "pdf": "guides/L4-P11_Out-in-the-Wild_Guide.pdf",
+  "keep": 12,
+  "editTask": "I have culled twice, edited my final twelve and added captions",
+  "skills": [
+    { "id": "anticipate", "name": "Anticipating the moment", "redo": "Shots 7 and 9" },
+    { "id": "stage", "name": "Finding a stage and waiting", "redo": "Shots 4 to 6" },
+    { "id": "coverage", "name": "Covering a whole event", "redo": "the coverage grid at another event" },
+    { "id": "welcome", "name": "Approaching people", "redo": "Shot 8" }
+  ],
+  "niches": ["Events", "Weddings", "Automotive", "Sports", "Nonprofits"],
+  "habit": "Follow up within 48 hours: five best photos and a friendly note.",
+  "terms": [
+    { "t": "Zone focusing", "d": "Setting focus and f-number in advance so everything in a certain range is sharp. Leaving a wide net in the water." },
+    { "t": "Fishing", "d": "Choosing a good background and waiting for a person to walk into it." },
+    { "t": "Layers", "d": "Several points of interest at different depths, like a busy stage play." },
+    { "t": "Editorial use", "d": "Photos that inform, such as news or a magazine article." },
+    { "t": "Commercial use", "d": "Photos that promote or sell something, such as a billboard." }
+  ],
+  "quiz": [
+    { "id": "sign", "q": "Two friends are leaning in toward each other, grinning. When do you start shooting?", "right": "Now, before the laugh", "wrong": ["Once they are laughing", "After you have checked the last photo"], "why": "Leaning in is the sign that a laugh is coming. Shoot on the sign and you'll catch the peak." },
+    { "id": "stage", "q": "You find a beautiful patch of light on an empty sidewalk. What does a street photographer do?", "right": "Frame it and give it ten minutes", "wrong": ["Move on, since nobody is there", "Follow people until one looks interesting"], "why": "Good street photographers don't chase. They pick the stage and let life walk in." },
+    { "id": "gap", "q": "Back home, your 200 event photos are all medium shots of cars. What did you skip?", "right": "The wide and detail columns of the coverage grid", "wrong": ["The second memory card", "The black and white edits"], "why": "An event needs wide, medium and detail, for the place, the people, the star and the action." },
+    { "id": "backs", "q": "Your crowd photos are full of people's backs. Where should you stand?", "right": "Beside the attraction, looking back at the crowd", "wrong": ["Farther behind the audience", "In the same spot, zoomed in"], "why": "Go where the faces are looking. That usually means next to whatever they came to see." },
+    { "id": "no", "q": "Someone notices your camera and shakes their head. What do you do?", "right": "Smile, lower the camera, and delete the photo if they ask", "wrong": ["Keep shooting, since it is a public place", "Switch to the long lens and carry on"], "why": "Being allowed to do something doesn't make it kind. Friendly photographers are welcome back." },
+    { "id": "ad", "q": "A drinks company wants your candid of a woman laughing for its billboard. What kind of use is that?", "right": "Commercial, so you need her release", "wrong": ["Editorial, so you can simply sell it", "Personal, so nothing is needed"], "why": "A billboard promotes something. Editorial use informs, such as a news story about the event." },
+    { "id": "zone", "q": "You set 18mm, f/8 and manual focus at about 8 feet. What do you gain?", "right": "You can shoot at once without waiting for focus", "wrong": ["The background melts away", "You can use a slower shutter for walkers"], "why": "Zone focusing makes a deep range sharp in advance, which is ideal for quick moments nearby." },
+    { "id": "remove", "q": "A stranger's arm pokes into your best event photo. What is the honest fix?", "right": "Crop tighter", "wrong": ["Erase the person with the Remove tool", "Add someone else in front"], "why": "People trust event photos to show what happened. Light and crop are fair, but adding or removing people isn't." }
+  ]
+}
