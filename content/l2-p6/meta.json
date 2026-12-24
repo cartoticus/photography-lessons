@@ -1,0 +1,35 @@
+{
+  "level": 2, "number": 6,
+  "title": "The RAW Rescue",
+  "tagline": "Take photos that look ruined, then bring them back from the dead with RAW files.",
+  "time": "About 3 hours",
+  "pdf": "guides/L2-P6_RAW-Rescue_Guide.pdf",
+  "keep": 3,
+  "editTask": "I have rescued Shot 2 and finished my Top 3",
+  "skills": [
+    { "id": "raw", "name": "Shooting and stretching RAW", "redo": "Shots 1 to 3" },
+    { "id": "wb", "name": "White balance", "redo": "Shots 4 to 6" },
+    { "id": "highlights", "name": "Protecting highlights", "redo": "Shots 7 and 8" },
+    { "id": "masks", "name": "Masks", "redo": "the sky and subject masks on Shot 9" },
+    { "id": "grade", "name": "Color grading and black and white", "redo": "Shots 10 and 11" }
+  ],
+  "niches": ["Real estate", "Weddings", "Product", "Portraits", "Food and restaurant"],
+  "habit": "Use one folder shape for every job: RAW, EDITS, EXPORTS.",
+  "terms": [
+    { "t": "RAW", "d": "The untouched data from the camera's sensor. A film negative, or the ingredients of a cake before baking." },
+    { "t": "JPEG", "d": "A finished photo. The camera has already chosen the color and contrast and thrown away what it didn't use." },
+    { "t": "Clipping", "d": "Areas so bright or dark that no detail was recorded. Like shouting into a microphone until it only crackles." },
+    { "t": "Dynamic range", "d": "The span from darkest to brightest a camera can record at once, like how low and high a singer can go." },
+    { "t": "Color grading", "d": "Adding chosen tints to shadows and highlights for mood. A film's signature look." }
+  ],
+  "quiz": [
+    { "id": "blue", "q": "You shot a whole set in RAW and it all came out blue. The white balance was on Tungsten. How bad is it?", "right": "Not bad, you can correct it fully in editing", "wrong": ["Terrible, the photos are lost", "Bad, only black and white can save them"], "why": "RAW keeps the sensor's data, so white balance can be chosen afterward. A JPEG has the wrong color baked in." },
+    { "id": "white", "q": "Part of a cloud was recorded as pure white. Can RAW bring the detail back?", "right": "No, nothing was recorded there", "wrong": ["Yes, always", "Yes, if you raise Exposure"], "why": "RAW can recover slightly bright areas sometimes, but pure white has no information in it at all." },
+    { "id": "window", "q": "You photograph a dim room with a bright window. What do you expose for?", "right": "The window, then lift the room later", "wrong": ["The darkest corner of the room", "The floor, then darken the window later"], "why": "Dark areas are easier to lift than white areas are to recover, so protect the brightest part you care about." },
+    { "id": "graph", "q": "You are shooting RAW. Where should the histogram sit?", "right": "Close to the right edge without touching it", "wrong": ["Piled against the right edge", "Piled against the left edge"], "why": "Bright without clipping gives you the cleanest file to work with. Touching the edge means detail is being lost." },
+    { "id": "flat", "q": "Side by side, your RAW looks duller than the JPEG. Is something wrong?", "right": "No, the JPEG was already edited in the camera", "wrong": ["Yes, the RAW file is damaged", "Yes, the lens needs cleaning"], "why": "The camera adds contrast, color and sharpening to the JPEG. The RAW is waiting for you to do that." },
+    { "id": "mask", "q": "The sky looks great but the car under it is too dark. What is the best fix?", "right": "Mask the car and brighten only that", "wrong": ["Raise Exposure for the whole photo", "Raise Vibrance"], "why": "Brightening everything would wash out the sky. A mask changes one area and leaves the rest alone." },
+    { "id": "grade", "q": "A friend looks at your photo and says \"nice filter\". What does the guide suggest?", "right": "Pull the color grade back", "wrong": ["Push the color grade further", "Export it again as a JPEG"], "why": "A grade works best when people feel it without noticing it. \"Nice photo\" is the comment you want." },
+    { "id": "burst", "q": "You want a long burst of a running dog. Why might RAW be a poor choice on the T3?", "right": "It fills the camera's memory after a few quick frames", "wrong": ["It only works on a tripod", "It turns off autofocus"], "why": "RAW files are much bigger, so the camera has to pause sooner. For long bursts, JPEG keeps going longer." }
+  ]
+}

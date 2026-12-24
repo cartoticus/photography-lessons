@@ -657,5 +657,306 @@ const LESSONS = [
     "why": "A little grain can be softened in editing. A blurry face can't be fixed."
    }
   ]
+ },
+ {
+  "id": "l2-p5",
+  "shots": 12,
+  "level": 2,
+  "number": 5,
+  "title": "Sharp on Purpose",
+  "tagline": "Stop hoping the camera guesses right. Decide exactly what's sharp, even when it's running at you.",
+  "time": "About 2.5 hours",
+  "pdf": "guides/L2-P5_Sharp-on-Purpose_Guide.pdf",
+  "keep": 3,
+  "editTask": "I have checked my shots at full size and sharpened only the keepers",
+  "skills": [
+   {
+    "id": "point",
+    "name": "Choosing the focus point",
+    "redo": "Shots 1 to 4"
+   },
+   {
+    "id": "manual",
+    "name": "Focusing by hand",
+    "redo": "Shots 5 to 7"
+   },
+   {
+    "id": "track",
+    "name": "Tracking moving subjects",
+    "redo": "Shots 8 to 10"
+   },
+   {
+    "id": "story",
+    "name": "Telling a story with focus",
+    "redo": "Shots 11 and 12"
+   },
+   {
+    "id": "blur",
+    "name": "Diagnosing blur",
+    "redo": "the blur doctor on your misses"
+   }
+  ],
+  "niches": [
+   "Weddings",
+   "Pets and family",
+   "Sports",
+   "Product"
+  ],
+  "habit": "Cull in three quick passes: reject the misses, flag the possibles, star the best.",
+  "terms": [
+   {
+    "t": "AF point",
+    "d": "One of the little boxes in the viewfinder where the camera can focus. The T3 has nine. Like the dot of a laser pointer."
+   },
+   {
+    "t": "One Shot",
+    "d": "A Canon focus mode that focuses once, then locks. For things that stay still."
+   },
+   {
+    "t": "Focus and recompose",
+    "d": "Lock focus on the subject, then shift the frame before you shoot. Like holding your place in a book with a finger."
+   },
+   {
+    "t": "Prefocus",
+    "d": "Focus on a spot before the action arrives there, like holding the door before the guest reaches it."
+   },
+   {
+    "t": "Keeper rate",
+    "d": "Sharp photos divided by photos taken. Watching it climb shows you are improving."
+   }
+  ],
+  "quiz": [
+   {
+    "id": "guess",
+    "q": "You photograph a friend behind a flower pot, using all nine points. The pot is sharp and your friend is not. Why?",
+    "right": "The camera usually grabs whatever is closest",
+    "wrong": [
+     "The lens is broken",
+     "The shutter speed was too slow"
+    ],
+    "why": "The camera doesn't know who matters to you. Pick one point and put it on your friend."
+   },
+   {
+    "id": "mode",
+    "q": "A dog is running toward you. Which focus mode?",
+    "right": "AI Servo",
+    "wrong": [
+     "One Shot",
+     "Manual focus, turning the ring as it runs"
+    ],
+    "why": "AI Servo keeps refocusing while you half-press. One Shot would lock where the dog used to be."
+   },
+   {
+    "id": "recompose",
+    "q": "You lock focus, slide the frame, and the subject goes soft every time. What is the likely cause?",
+    "right": "The camera is in AI Servo",
+    "wrong": [
+     "The camera is in One Shot",
+     "The ISO is too low"
+    ],
+    "why": "AI Servo refocuses as soon as you slide. Focus and recompose needs One Shot, or you can move the focus point instead."
+   },
+   {
+    "id": "smear",
+    "q": "The runner is smeared but the fence behind is crisp. What is the cure?",
+    "right": "A faster shutter speed",
+    "wrong": [
+     "A different focus point",
+     "A steadier grip"
+    ],
+    "why": "Only the subject blurred, so it moved while the shutter was open. If the camera had shaken, the fence would be smeared too."
+   },
+   {
+    "id": "shake",
+    "q": "Everything in the photo is smeared in the same direction. What happened?",
+    "right": "The camera moved during the shot",
+    "wrong": [
+     "Focus landed on the wrong thing",
+     "The subject moved"
+    ],
+    "why": "When everything smears one way, it is camera shake. Use a faster shutter or lean on something solid."
+   },
+   {
+    "id": "hunt",
+    "q": "Your lens hunts back and forth on a plain white wall. What do you do?",
+    "right": "Aim at an edge the same distance away, then reframe",
+    "wrong": [
+     "Press the shutter harder",
+     "Turn the focus ring while the lens is on AF"
+    ],
+    "why": "Autofocus needs contrast to grab. Forcing the ring while the switch is on AF can harm the lens."
+   },
+   {
+    "id": "fence",
+    "q": "You are shooting through a fence at a football field. How do you make the fence nearly vanish?",
+    "right": "Get right up to it, zoom in and focus by hand beyond it",
+    "wrong": [
+     "Step well back and use f/16",
+     "Let all nine points choose"
+    ],
+    "why": "Something that close, at a long zoom and a low f-number, blurs away. Focusing by hand stops the camera grabbing the wire."
+   },
+   {
+    "id": "sharpen",
+    "q": "The eyes are out of focus. How much will the Sharpening slider help?",
+    "right": "Hardly at all",
+    "wrong": [
+     "Completely, if you set it to 100",
+     "Completely, if you add a mask"
+    ],
+    "why": "Sharpening strengthens edges that are already there. It can't bring back focus that landed somewhere else."
+   }
+  ]
+ },
+ {
+  "id": "l2-p6",
+  "shots": 12,
+  "level": 2,
+  "number": 6,
+  "title": "The RAW Rescue",
+  "tagline": "Take photos that look ruined, then bring them back from the dead with RAW files.",
+  "time": "About 3 hours",
+  "pdf": "guides/L2-P6_RAW-Rescue_Guide.pdf",
+  "keep": 3,
+  "editTask": "I have rescued Shot 2 and finished my Top 3",
+  "skills": [
+   {
+    "id": "raw",
+    "name": "Shooting and stretching RAW",
+    "redo": "Shots 1 to 3"
+   },
+   {
+    "id": "wb",
+    "name": "White balance",
+    "redo": "Shots 4 to 6"
+   },
+   {
+    "id": "highlights",
+    "name": "Protecting highlights",
+    "redo": "Shots 7 and 8"
+   },
+   {
+    "id": "masks",
+    "name": "Masks",
+    "redo": "the sky and subject masks on Shot 9"
+   },
+   {
+    "id": "grade",
+    "name": "Color grading and black and white",
+    "redo": "Shots 10 and 11"
+   }
+  ],
+  "niches": [
+   "Real estate",
+   "Weddings",
+   "Product",
+   "Portraits",
+   "Food and restaurant"
+  ],
+  "habit": "Use one folder shape for every job: RAW, EDITS, EXPORTS.",
+  "terms": [
+   {
+    "t": "RAW",
+    "d": "The untouched data from the camera's sensor. A film negative, or the ingredients of a cake before baking."
+   },
+   {
+    "t": "JPEG",
+    "d": "A finished photo. The camera has already chosen the color and contrast and thrown away what it didn't use."
+   },
+   {
+    "t": "Clipping",
+    "d": "Areas so bright or dark that no detail was recorded. Like shouting into a microphone until it only crackles."
+   },
+   {
+    "t": "Dynamic range",
+    "d": "The span from darkest to brightest a camera can record at once, like how low and high a singer can go."
+   },
+   {
+    "t": "Color grading",
+    "d": "Adding chosen tints to shadows and highlights for mood. A film's signature look."
+   }
+  ],
+  "quiz": [
+   {
+    "id": "blue",
+    "q": "You shot a whole set in RAW and it all came out blue. The white balance was on Tungsten. How bad is it?",
+    "right": "Not bad, you can correct it fully in editing",
+    "wrong": [
+     "Terrible, the photos are lost",
+     "Bad, only black and white can save them"
+    ],
+    "why": "RAW keeps the sensor's data, so white balance can be chosen afterward. A JPEG has the wrong color baked in."
+   },
+   {
+    "id": "white",
+    "q": "Part of a cloud was recorded as pure white. Can RAW bring the detail back?",
+    "right": "No, nothing was recorded there",
+    "wrong": [
+     "Yes, always",
+     "Yes, if you raise Exposure"
+    ],
+    "why": "RAW can recover slightly bright areas sometimes, but pure white has no information in it at all."
+   },
+   {
+    "id": "window",
+    "q": "You photograph a dim room with a bright window. What do you expose for?",
+    "right": "The window, then lift the room later",
+    "wrong": [
+     "The darkest corner of the room",
+     "The floor, then darken the window later"
+    ],
+    "why": "Dark areas are easier to lift than white areas are to recover, so protect the brightest part you care about."
+   },
+   {
+    "id": "graph",
+    "q": "You are shooting RAW. Where should the histogram sit?",
+    "right": "Close to the right edge without touching it",
+    "wrong": [
+     "Piled against the right edge",
+     "Piled against the left edge"
+    ],
+    "why": "Bright without clipping gives you the cleanest file to work with. Touching the edge means detail is being lost."
+   },
+   {
+    "id": "flat",
+    "q": "Side by side, your RAW looks duller than the JPEG. Is something wrong?",
+    "right": "No, the JPEG was already edited in the camera",
+    "wrong": [
+     "Yes, the RAW file is damaged",
+     "Yes, the lens needs cleaning"
+    ],
+    "why": "The camera adds contrast, color and sharpening to the JPEG. The RAW is waiting for you to do that."
+   },
+   {
+    "id": "mask",
+    "q": "The sky looks great but the car under it is too dark. What is the best fix?",
+    "right": "Mask the car and brighten only that",
+    "wrong": [
+     "Raise Exposure for the whole photo",
+     "Raise Vibrance"
+    ],
+    "why": "Brightening everything would wash out the sky. A mask changes one area and leaves the rest alone."
+   },
+   {
+    "id": "grade",
+    "q": "A friend looks at your photo and says \"nice filter\". What does the guide suggest?",
+    "right": "Pull the color grade back",
+    "wrong": [
+     "Push the color grade further",
+     "Export it again as a JPEG"
+    ],
+    "why": "A grade works best when people feel it without noticing it. \"Nice photo\" is the comment you want."
+   },
+   {
+    "id": "burst",
+    "q": "You want a long burst of a running dog. Why might RAW be a poor choice on the T3?",
+    "right": "It fills the camera's memory after a few quick frames",
+    "wrong": [
+     "It only works on a tripod",
+     "It turns off autofocus"
+    ],
+    "why": "RAW files are much bigger, so the camera has to pause sooner. For long bursts, JPEG keeps going longer."
+   }
+  ]
  }
 ];
